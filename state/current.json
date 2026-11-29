@@ -2155,19 +2155,6 @@
    ],
    "to": "30 November 2026 12:00"
   },
-  "146685a3743b0290": {
-   "city": "L-Imqabba",
-   "from": "28 November 2026 07:00",
-   "streets": [
-    "TRIQ IL- MADONNA TAL-GILJU",
-    "MISRAH IL- MISSJONI Z-ZGHIRA",
-    "TRIQ ANNETTO A. CARUANA",
-    "TRIQ TAS- SEJBA",
-    "TRIQ IL- BARUMBARA",
-    "TRIQ L- AHWA GHIGO"
-   ],
-   "to": "28 November 2026 13:00"
-  },
   "1c124fc4937b6d8c": {
    "city": "Hal Qormi",
    "from": "29 November 2026 05:00",
@@ -2186,15 +2173,6 @@
    ],
    "to": "30 November 2026 13:00"
   },
-  "1f8389a224bfc2a6": {
-   "city": "Hal Luqa",
-   "from": "28 November 2026 07:00",
-   "streets": [
-    "TRIQ HAL TARXIEN",
-    "TRIQ MIKIELANG SAPIANO"
-   ],
-   "to": "28 November 2026 12:00"
-  },
   "24fa8dd6318f701e": {
    "city": "Haz-Zabbar",
    "from": "02 December 2026 07:00",
@@ -2205,16 +2183,6 @@
     "TRIQ IL- GILJU"
    ],
    "to": "02 December 2026 12:00"
-  },
-  "26a827788f1eb9b4": {
-   "city": "Il-Birgu",
-   "from": "28 November 2026 07:00",
-   "streets": [
-    "TRIQ IL- PAPA ALESSANDRU VII",
-    "TRIQ IL- MINA L-KBIRA",
-    "TRIQ IL- KUNSILL POPOLARI"
-   ],
-   "to": "28 November 2026 11:00"
   },
   "3166d43d6442625e": {
    "city": "In-Naxxar",
@@ -2291,16 +2259,6 @@
     "TRIQ PIETRU XUEREB"
    ],
    "to": "02 December 2026 13:30"
-  },
-  "64c0598e954970e6": {
-   "city": "San Pawl il-Bahar",
-   "from": "28 November 2026 07:00",
-   "streets": [
-    "TRIQ SAN GORG",
-    "TRIQ PARADES",
-    "TRIQ SAN PAWL"
-   ],
-   "to": "28 November 2026 15:00"
   },
   "68f4ee3bb712e6e3": {
    "city": "Il-Birgu",
@@ -2417,18 +2375,6 @@
    ],
    "to": "01 December 2026 13:00"
   },
-  "adfb83a25d431575": {
-   "city": "L-Imgarr",
-   "from": "28 November 2026 07:00",
-   "streets": [
-    "AREA TA' L-IMSELLIET",
-    "TRIQ TAL-HZEJJEN L/O MGARR",
-    "AREA TAL IMSELLIET",
-    "MSELLIET",
-    "HZEJJEN"
-   ],
-   "to": "28 November 2026 12:00"
-  },
   "b89ee419a7dd2dfb": {
    "city": "Marsaxlokk",
    "from": "02 December 2026 07:00",
@@ -2438,16 +2384,6 @@
     "TRIQ L- ARZNELL"
    ],
    "to": "02 December 2026 13:00"
-  },
-  "b9ae4107fa6eb6c3": {
-   "city": "Il-Belt Valletta",
-   "from": "28 November 2026 07:00",
-   "streets": [
-    "TRIQ L- IFRAN",
-    "TRIQ TAT- TEATRU L-ANTIK",
-    "TRIQ L- ARCISQOF"
-   ],
-   "to": "28 November 2026 14:00"
   },
   "c193383098881b43": {
    "city": "Ix-Xewkija",
