@@ -1767,64 +1767,6 @@
    ],
    "transformers_sha256": "e492eac96fea7f87dedace9e57b7f2422548f28e1b05debad178b4c9003490fc"
   },
-  "42163": {
-   "CaseID": "42163",
-   "EndDate": "2026-12-02T03:00:00+01:00",
-   "StartDate": "2026-12-01T23:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "631",
-     "feeders": [
-      "8",
-      "9",
-      "2",
-      "3",
-      "12"
-     ]
-    },
-    {
-     "TransformerId": "631",
-     "feeders": [
-      "8",
-      "9",
-      "2",
-      "3",
-      "12"
-     ]
-    },
-    {
-     "TransformerId": "631",
-     "feeders": [
-      "8",
-      "9",
-      "2",
-      "3",
-      "12"
-     ]
-    },
-    {
-     "TransformerId": "631",
-     "feeders": [
-      "8",
-      "9",
-      "2",
-      "3",
-      "12"
-     ]
-    },
-    {
-     "TransformerId": "631",
-     "feeders": [
-      "8",
-      "9",
-      "2",
-      "3",
-      "12"
-     ]
-    }
-   ],
-   "transformers_sha256": "43ef6084854fcd7474be907053bdcb6620253c8fefec5da5ff3086d255848451"
-  },
   "42164": {
    "CaseID": "42164",
    "EndDate": "2026-12-02T13:00:00+01:00",
@@ -1860,20 +1802,324 @@
     }
    ],
    "transformers_sha256": "7109466205fb7da9f652dd07ddf7ee0b5154fc563f29e748e77ac7be7b252652"
+  },
+  "42166": {
+   "CaseID": "42166",
+   "EndDate": "2026-12-02T11:00:00+01:00",
+   "StartDate": "2026-12-02T07:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "854",
+     "feeders": [
+      "2"
+     ]
+    }
+   ],
+   "transformers_sha256": "b3879fb7ecc94760daa52201b2baef7b3ab8b7cb6ff5b54da3a034bf44598306"
+  },
+  "42167": {
+   "CaseID": "42167",
+   "EndDate": "2026-12-03T13:00:00+01:00",
+   "StartDate": "2026-12-03T07:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "144",
+     "feeders": [
+      "16"
+     ]
+    }
+   ],
+   "transformers_sha256": "6e1ba80487a667dc5f9b014ed56b1972c2b5ad1616c1b8ce579c26c1a169b695"
+  },
+  "42168": {
+   "CaseID": "42168",
+   "EndDate": "2026-12-04T03:00:00+01:00",
+   "StartDate": "2026-12-03T23:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "1395",
+     "feeders": [
+      "5"
+     ]
+    }
+   ],
+   "transformers_sha256": "252bb06724abd778a12283d6173bead07887a37c7af8e92e7081b715449837a2"
+  },
+  "42169": {
+   "CaseID": "42169",
+   "EndDate": "2026-12-09T13:00:00+01:00",
+   "StartDate": "2026-12-09T07:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "1837",
+     "feeders": [
+      "1"
+     ]
+    }
+   ],
+   "transformers_sha256": "db7426f968a3e513ff9e498aabdac10d7dd0d888a9cabc09586a38cd4b0c63bf"
+  },
+  "42170": {
+   "CaseID": "42170",
+   "EndDate": "2026-12-03T12:00:00+01:00",
+   "StartDate": "2026-12-03T08:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "481",
+     "feeders": [
+      "13",
+      "12",
+      "9",
+      "5",
+      "6",
+      "11",
+      "7",
+      "2",
+      "10",
+      "14",
+      "3"
+     ]
+    }
+   ],
+   "transformers_sha256": "453782dfdac425251a8a60e28d6d300e04a1f15605170d819a828df78f6cdd66"
+  },
+  "42171": {
+   "CaseID": "42171",
+   "EndDate": "2026-12-02T08:00:00+01:00",
+   "StartDate": "2026-12-02T04:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "254",
+     "feeders": [
+      "12",
+      "Unknown"
+     ]
+    },
+    {
+     "TransformerId": "254",
+     "feeders": [
+      "12",
+      "Unknown"
+     ]
+    }
+   ],
+   "transformers_sha256": "1dac52c6ea202f9056ee41dc61a64e882ccf373c6711b1ece61161dd5bc76a78"
+  },
+  "42172": {
+   "CaseID": "42172",
+   "EndDate": "2026-12-07T12:00:00+01:00",
+   "StartDate": "2026-12-07T08:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "646",
+     "feeders": [
+      "12"
+     ]
+    }
+   ],
+   "transformers_sha256": "ccccf14cc4b7d7d3edfe3b6f4d8c036cfa7f584f2e51d9042cc442d811148a63"
+  },
+  "42173": {
+   "CaseID": "42173",
+   "EndDate": "2026-12-07T12:00:00+01:00",
+   "StartDate": "2026-12-07T08:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "1169",
+     "feeders": [
+      "2"
+     ]
+    }
+   ],
+   "transformers_sha256": "20fb8f327284df6015646200a4c7e4c230fe89643295df5d56207612558047c9"
+  },
+  "42174": {
+   "CaseID": "42174",
+   "EndDate": "2026-12-02T13:00:00+01:00",
+   "StartDate": "2026-12-02T08:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "1851",
+     "feeders": [
+      "1"
+     ]
+    }
+   ],
+   "transformers_sha256": "90b2f99938180c24329990ab1df2ac6e48f43e84fd4c8e4d792ea5aa850ced36"
   }
  },
  "planned_page": {
-  "01e3c29916876be6": {
-   "city": "Il-Mosta",
-   "from": "01 December 2026 03:15",
+  "03463b8501788edf": {
+   "city": "San Gwann",
+   "from": "02 December 2026 07:00",
    "streets": [
-    "SQAQ IL- MITHNA L-QADIMA",
-    "TRIQ IL- QASIRA",
-    "TRIQ IT- TORRI",
-    "TRIQ L- ISPERANZA",
-    "TRIQ IL- MITHNA L-QADIMA"
+    "TRIQ MUDEST SAPIANO",
+    "TRIQ IL- KUNCIZZJONI",
+    "TRIQ IL- FURRAJNA",
+    "SQAQ TOMNA",
+    "TRIQ IL- KAPUCCINI"
    ],
-   "to": "01 December 2026 08:30"
+   "to": "02 December 2026 14:00"
   },
   "0465023564c39ac6": {
    "city": "L-Gharb",
@@ -1895,29 +2141,6 @@
     "TRIQ FRANGISK PORTELLI SQAQ NRU. 4"
    ],
    "to": "04 December 2026 09:15"
-  },
-  "075908ecf98de4f3": {
-   "city": "Il-Belt Valletta",
-   "from": "01 December 2026 04:30",
-   "streets": [
-    "TRIQ MELITA",
-    "TRIQ IL- MERKANTI",
-    "TRIQ SAN ZAKKARIJA",
-    "TRIQ NOFS IN-NHAR"
-   ],
-   "to": "01 December 2026 08:30"
-  },
-  "09719ad5102c2b4f": {
-   "city": "Birkirkara",
-   "from": "01 December 2026 06:00",
-   "streets": [
-    "TRIQ IL- QARCILLA",
-    "TRIQ NOTABILE",
-    "TRIQ IL- PASSJU",
-    "TRIQ L- AKWEDOTT",
-    "TRIQ L- ARKATI"
-   ],
-   "to": "01 December 2026 16:00"
   },
   "098c3078735911ff": {
    "city": "Il-Fgura",
@@ -1989,14 +2212,6 @@
    ],
    "to": "03 December 2026 11:59"
   },
-  "3166d43d6442625e": {
-   "city": "In-Naxxar",
-   "from": "01 December 2026 04:30",
-   "streets": [
-    "TRIQ L- ISKOLA"
-   ],
-   "to": "01 December 2026 08:30"
-  },
   "37f0e4483d3cfc9a": {
    "city": "Santa Venera",
    "from": "03 December 2026 22:00",
@@ -2016,22 +2231,17 @@
    ],
    "to": "04 December 2026 05:00"
   },
-  "3fb452a9da4b56cf": {
-   "city": "Il-Munxar",
-   "from": "01 December 2026 08:30",
+  "4b60cd90c95a1d2d": {
+   "city": "Il-Fgura",
+   "from": "02 December 2026 07:00",
    "streets": [
-    "SQAQ TA RINOTA",
-    "SQAQ IT-TAKSIS",
-    "TRIQ KOLACI",
-    "PJAZZA TAL- KNISJA",
-    "TRIQ DAMASKU",
-    "TRIQ TA' RINOTA",
-    "TRIQ DUN ALAN FENECH",
-    "TRIQ IL- MADONNA TAL-KARMNU",
-    "TRIQ DUN SPIR GAUCI",
-    "TRIQ IL- KALKARA TAL-GIR"
+    "TRIQ TAL- KLERKU",
+    "TRIQ IL- KARMNU",
+    "TRIQ SAN XMUN",
+    "TRIQ ANTONIO U MARIA CUMBO",
+    "TRIQ L- ERBATAX TA' DICEMBRU 1945"
    ],
-   "to": "01 December 2026 14:30"
+   "to": "02 December 2026 11:00"
   },
   "4c8b699f706c36e0": {
    "city": "Iz-Zurrieq",
@@ -2045,6 +2255,16 @@
     "TRIQ IT- TAHHAN"
    ],
    "to": "02 December 2026 13:00"
+  },
+  "4e54304cc69dfef5": {
+   "city": "Tas-Sliema",
+   "from": "07 December 2026 08:30",
+   "streets": [
+    "TRIQ IL- KULLEGG L-ANTIK",
+    "TRIQ DEPIRO",
+    "TRIQ MANWEL DIMECH"
+   ],
+   "to": "07 December 2026 12:30"
   },
   "549e62aae5138208": {
    "city": "Ta Kercem",
@@ -2070,24 +2290,6 @@
    ],
    "to": "03 December 2026 15:00"
   },
-  "5999765b8f72cfe1": {
-   "city": "Il-Fgura",
-   "from": "01 December 2026 08:00",
-   "streets": [
-    "TRIQ IL- KITBA",
-    "TRIQ IL- BUQEXREM",
-    "TRIQ IR- RUZELL",
-    "TRIQ SAN GORG PRECA",
-    "TRIQ PACE U GRASSO",
-    "TRIQ IS- SUR",
-    "TRIQ KENT",
-    "TRIQ MATER BONI CONSILII",
-    "TRIQ IL- KARMNU",
-    "TRIQ L- ERBATAX TA' DICEMBRU 1945",
-    "TRIQ IT- TEKNOLOGIJA MODERNA"
-   ],
-   "to": "01 December 2026 12:00"
-  },
   "59f3b57c9cfc9625": {
    "city": "Tal-Pietà",
    "from": "02 December 2026 07:30",
@@ -2105,31 +2307,16 @@
    ],
    "to": "04 December 2026 07:00"
   },
-  "68f4ee3bb712e6e3": {
-   "city": "Il-Birgu",
-   "from": "01 December 2026 07:00",
+  "68db9cdc4aedd562": {
+   "city": "Hal Safi",
+   "from": "03 December 2026 07:00",
    "streets": [
-    "TRIQ IC- CENTINARJU TAL-PARROCCA",
-    "TRIQ IL- PALAZZ L-ANTIK TAL-GVERNATUR",
-    "PJAZZA TAL- BELT VITTORIOSA",
-    "TRIQ DESAIN",
-    "TRIQ IL- KWARTIER",
-    "TRIQ IL- FOSS",
-    "TELGHET IL- FOSS",
-    "TRIQ HILDA TABONE",
-    "TRIQ ANTIKA",
-    "TRIQ LA VALLETTE",
-    "TRIQ SAN FILIPPU",
-    "PJAZZETTA SAN FILIPPU",
-    "TRIQ PATRI INDRI VELLA O.P.",
-    "TRIQ EMANUEL ATTERD BEZZINA",
-    "TRIQ IL- MIRATUR",
-    "TRIQ ID- DEJQA",
-    "TRIQ IL- MANDRAGG",
-    "TRIQ LORENZO GAFA'",
-    "TRIQ DE OPERTIS"
+    "TRIQ IL- KUCCARD",
+    "TRIQ IN- NASSABA",
+    "TRIQ SALVU CAUCHI",
+    "TRIQ L- ISKOLA"
    ],
-   "to": "01 December 2026 11:00"
+   "to": "03 December 2026 13:00"
   },
   "6e63a88843fbfebf": {
    "city": "Il-Fgura",
@@ -2140,6 +2327,19 @@
     "TRIQ IL- FOSS"
    ],
    "to": "03 December 2026 13:00"
+  },
+  "7375d60018152780": {
+   "city": "Il-Fgura",
+   "from": "02 December 2026 07:00",
+   "streets": [
+    "TRIQ IL- LIEDNA",
+    "TRIQ IL- GIZI",
+    "TRIQ SAN MIKIEL",
+    "SQAQ RJALLU",
+    "TRIQ IL- KAMPANELLA",
+    "TRIQ HAZ-ZABBAR"
+   ],
+   "to": "02 December 2026 13:30"
   },
   "771bad77ef851cae": {
    "city": "Haz-Zabbar",
@@ -2187,6 +2387,16 @@
    ],
    "to": "04 December 2026 05:00"
   },
+  "794984a6676bca03": {
+   "city": "Tas-Sliema",
+   "from": "07 December 2026 08:30",
+   "streets": [
+    "TRIQ PATRI MARJANU VELLA",
+    "TRIQ IL- KULLEGG L-ANTIK",
+    "TRIQ SANT 'ENRIKU"
+   ],
+   "to": "07 December 2026 12:30"
+  },
   "79b031a112ff8dba": {
    "city": "Il-Qala",
    "from": "03 December 2026 08:30",
@@ -2210,27 +2420,14 @@
    ],
    "to": "04 December 2026 09:15"
   },
-  "80b1e69c8e14c3dd": {
-   "city": "San Giljan",
-   "from": "01 December 2026 08:00",
+  "86e4f0a724e4533f": {
+   "city": "San Pawl il-Bahar",
+   "from": "02 December 2026 08:00",
    "streets": [
-    "TRIQ IL- BALLUT",
-    "TRIQ BONAVITA",
-    "TRIQ IL- QALB IMQADDSA",
-    "SQAQ L- IMRABAT"
+    "TRIQ SAN PAWL",
+    "TREJQET TONI FENECH"
    ],
-   "to": "01 December 2026 14:00"
-  },
-  "81135f238e4327a1": {
-   "city": "In-Naxxar",
-   "from": "01 December 2026 19:00",
-   "streets": [
-    "TRIQ BURMARRAD",
-    "TRIQ IS- SALINA",
-    "IT-TELGHA T' ALLA U OMMU",
-    "TREJQET IL- KAMPANJOL"
-   ],
-   "to": "01 December 2026 22:00"
+   "to": "02 December 2026 13:00"
   },
   "8f30fee5fdbb7c7d": {
    "city": "Hal Lija",
@@ -2247,19 +2444,41 @@
    ],
    "to": "02 December 2026 11:00"
   },
-  "9517cef80ca6272f": {
-   "city": "Il-Birgu",
-   "from": "01 December 2026 07:00",
+  "962ae7ebf9966d30": {
+   "city": "Il-Mosta",
+   "from": "03 December 2026 08:30",
    "streets": [
-    "TRIQ IL- PALAZZ L-ANTIK TAL-GVERNATUR",
-    "PJAZZA TAL- BELT VITTORIOSA",
-    "TRIQ NESTU LAIVIERA",
-    "TRIQ DESAIN",
-    "TRIQ SAN LAWRENZ",
-    "TRIQ SAN FILIPPU",
-    "TRIQ SANT'ANTON"
+    "TRIQ ID- DAWR",
+    "TRIQ IT- TAHHAN",
+    "VJAL L- INDIPENDENZA",
+    "TRIQ L- ALWETTA",
+    "TRIQ IL- BUFULA HAMRA",
+    "TRIQ IL- GZARI",
+    "TRIQ L- ISTRINGELL",
+    "TRIQ IL- KULTELLAZZ",
+    "TRIQ IL- MITHNA",
+    "TRIQ L- ISTIRATUR",
+    "TRIQ IL- BALLATA",
+    "TRIQ IL- BDOTI",
+    "TRIQ IN- NASBA",
+    "TRIQ IL- PLANEC",
+    "TRIQ IL- GRADILJOLI",
+    "TRIQ IR- RUZINJOL",
+    "TRIQ ALOFJU WIGNACOURT"
    ],
-   "to": "01 December 2026 11:00"
+   "to": "03 December 2026 12:00"
+  },
+  "9929d23895111ebc": {
+   "city": "Il-Furjana",
+   "from": "02 December 2026 04:30",
+   "streets": [
+    "PJAZZA ROBERT SAMUT",
+    "TRIQ SAN TUMAS",
+    "TRIQ IL- MIRATUR",
+    "TRIQ SAN PUBLJU",
+    "TRIQ L- ISQOF MAURO CARUANA"
+   ],
+   "to": "02 December 2026 08:30"
   },
   "a0ca9990e246ccb8": {
    "city": "Haz-Zabbar",
@@ -2302,16 +2521,16 @@
    ],
    "to": "04 December 2026 09:15"
   },
-  "a82faa533297d479": {
-   "city": "Hal Safi",
-   "from": "01 December 2026 07:00",
+  "a96137c2c67965c4": {
+   "city": "Hal Ghaxaq",
+   "from": "09 December 2026 07:00",
    "streets": [
-    "TRIQ IL- KUCCARD",
-    "TRIQ IN- NASSABA",
-    "TRIQ SALVU CAUCHI",
-    "TRIQ L- ISKOLA"
+    "TRIQ TAL- MILLIERI",
+    "TRIQ IL- HABB IL-QAMH",
+    "TRIQ IL- LELLUX",
+    "TRIQ IN- NIGEM"
    ],
-   "to": "01 December 2026 13:00"
+   "to": "09 December 2026 13:00"
   },
   "aa35813a62ae7824": {
    "city": "Birzebbuga",
@@ -2324,6 +2543,17 @@
     "WESGHA RAMON PERELLOS"
    ],
    "to": "03 December 2026 14:00"
+  },
+  "ad6d2e553ad3d649": {
+   "city": "San Gwann",
+   "from": "03 December 2026 23:00",
+   "streets": [
+    "TRIQ MASSABIELLE",
+    "TRIQ GUZE' COLOMBO",
+    "TRIQ IL- KAPUCCINI",
+    "TRIQ IN- NAXXAR"
+   ],
+   "to": "04 December 2026 03:30"
   },
   "aee5d0dd917128f0": {
    "city": "Il-Fontana",
@@ -2374,24 +2604,6 @@
    ],
    "to": "02 December 2026 14:00"
   },
-  "cdadc8344a4cf3e2": {
-   "city": "Il-Belt Valletta",
-   "from": "01 December 2026 04:30",
-   "streets": [
-    "TRIQ L- IFRAN",
-    "TRIQ ID- DEJQA",
-    "TRIQ IR- REPUBBLIKA",
-    "TRIQ MELITA",
-    "TRIQ MIKIEL ANTON VASSALLI",
-    "TRIQ SAN MARK",
-    "TRIQ SAN BJAGJU",
-    "TRIQ L- INGINIERI",
-    "TRIQ IL- MITHNA",
-    "TRIQ NOFS IN-NHAR",
-    "TRIQ SANT' ANDRIJA"
-   ],
-   "to": "01 December 2026 08:30"
-  },
   "cee79ec12a942d13": {
    "city": "Marsaxlokk",
    "from": "02 December 2026 07:30",
@@ -2402,25 +2614,15 @@
    ],
    "to": "02 December 2026 11:00"
   },
-  "cfe257b4f1f9c26e": {
-   "city": "L-Imsida",
-   "from": "01 December 2026 07:30",
+  "df26469e8cf2bb9a": {
+   "city": "San Giljan",
+   "from": "07 December 2026 08:30",
    "streets": [
-    "TRIQ SAN LWIGI",
-    "TRIQ IT- TABIB ROBERT NAUDI",
-    "TRIQ JOHNNY CATANIA"
+    "TELGHET SAN GILJAN",
+    "SQAQ FABRI",
+    "TRIQ BIRKIRKARA"
    ],
-   "to": "01 December 2026 13:30"
-  },
-  "d2cbeb9dcf6fba36": {
-   "city": "Marsaskala",
-   "from": "01 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- KAVETTI",
-    "TRIQ IL- QAWWARA",
-    "TRIQ ID- DOLMEN"
-   ],
-   "to": "01 December 2026 13:00"
+   "to": "07 December 2026 12:30"
   },
   "e07638814350e1a3": {
    "city": "Ta’ Kercem",
@@ -2446,17 +2648,6 @@
    ],
    "to": "02 December 2026 16:00"
   },
-  "e3d59d6e6c152792": {
-   "city": "In-Naxxar",
-   "from": "01 December 2026 07:00",
-   "streets": [
-    "TRIQ BURMARRAD",
-    "TRIQ IS- SALINA",
-    "IT-TELGHA T' ALLA U OMMU",
-    "TREJQET IL- KAMPANJOL"
-   ],
-   "to": "01 December 2026 10:00"
-  },
   "e56f48c72b03c1bc": {
    "city": "Il-Hamrun",
    "from": "02 December 2026 07:30",
@@ -2479,18 +2670,6 @@
     "TRIQ CONGREVE"
    ],
    "to": "02 December 2026 07:00"
-  },
-  "e6e761bb95b17c4c": {
-   "city": "Hal Qormi",
-   "from": "01 December 2026 07:00",
-   "streets": [
-    "TRIQ SAN BASTJAN",
-    "TRIQ SAN RAFEL",
-    "TRIQ SAN BENEDITTU",
-    "TRIQ SAN GUZEPP",
-    "TRIQ SAN BARTOLOMEW"
-   ],
-   "to": "01 December 2026 12:00"
   },
   "ed5824b26ab92539": {
    "city": "Ir-Rabat, Ghawdex",
@@ -2541,34 +2720,6 @@
     "SQAQ NRU. 2"
    ],
    "to": "03 December 2026 16:00"
-  },
-  "f71627957c0721e9": {
-   "city": "Is-Siggiewi",
-   "from": "01 December 2026 04:30",
-   "streets": [
-    "TRIQ IL- GIRGENTI",
-    "TRIQ DUN MANWEL ZAMMIT",
-    "TRIQ DUN ANTON VELLA",
-    "TRIQ GASPARE PACE",
-    "QASAM TAL- BINI TAL-GVERN",
-    "TRIQ PATRI GUZEPP DELIA",
-    "TRIQ BLAT IL-QAMAR",
-    "TRIQ IT- TANK",
-    "TRIQ BLAT IL-QAMAR",
-    "TRIQ GDIDA FI",
-    "TRIQ SAN GORG PRECA",
-    "TRIQ TA' BUR IL-KBIR",
-    "TRIQ PAWLU AQUILINA",
-    "SQAQ TAL- BECCUN",
-    "TRIQ GUZEPPI AGIUS",
-    "TRIQ GMIEL IL-WIDIEN",
-    "TRIQ MONS. F. X. MANGION",
-    "TRIQ NIKOLA BONELLO",
-    "TRIQ SALVATORE MALLIA",
-    "TRIQ IS- SALIB",
-    "TRIQ GUZEPPI BUSUTTIL"
-   ],
-   "to": "01 December 2026 07:00"
   }
  }
 }
