@@ -22,6 +22,10 @@ def render(report: dict) -> str:
     with open(TEMPLATE_PATH, "r", encoding="utf-8") as f:
         template = f.read()
     payload = json.dumps(report, ensure_ascii=False, separators=(",", ":"))
+    # Feed text is untrusted: a literal "</script>" inside any string would end the data block
+    # early and let markup through. Escaping "<" as a JSON unicode escape keeps the JSON valid
+    # and the script element intact.
+    payload = payload.replace("<", "\\u003c")
     return template.replace("__GRIDDY_REPORT__", payload)
 
 
