@@ -1152,27 +1152,6 @@
    ],
    "to": "11 December 2026 13:00"
   },
-  "2cdb2a1deaa55148": {
-   "city": "Marsaxlokk",
-   "from": "05 December 2026 07:00",
-   "streets": [
-    "TRIQ AXTART",
-    "TRIQ MELQART",
-    "TRIQ CADEO"
-   ],
-   "to": "05 December 2026 12:00"
-  },
-  "3898f6f2fba91afe": {
-   "city": "Hal Safi",
-   "from": "05 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- KUCCARD",
-    "TRIQ IS- SUMMIEN",
-    "TRIQ IN- NASSABA",
-    "TRIQ L- ISKOLA"
-   ],
-   "to": "05 December 2026 13:00"
-  },
   "4514c31de982c352": {
    "city": "Hal Kirkop",
    "from": "07 December 2026 07:00",
@@ -1284,30 +1263,6 @@
    ],
    "to": "06 December 2026 17:00"
   },
-  "a34ca055a13fa328": {
-   "city": "Il-Mellieha",
-   "from": "05 December 2026 08:00",
-   "streets": [
-    "TRIQ L- GHASAFAR",
-    "TRIQ SAN GUZEPP",
-    "TRIQ IR- RADED",
-    "TRIQ MEJJIESA",
-    "TRIQ DUN MANWEL GRIMA",
-    "TREJQET IL- GHABEX",
-    "TRIQ IR- RAHHALA",
-    "MISRAH IL- PARROCCA"
-   ],
-   "to": "05 December 2026 13:00"
-  },
-  "a5f0282d230189d7": {
-   "city": "Il-Birgu",
-   "from": "05 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- PAPA ALESSANDRU VII",
-    "TRIQ IL- KUNSILL POPOLARI"
-   ],
-   "to": "05 December 2026 11:45"
-  },
   "a96137c2c67965c4": {
    "city": "Hal Ghaxaq",
    "from": "09 December 2026 07:00",
@@ -1330,19 +1285,6 @@
    ],
    "to": "09 December 2026 11:00"
   },
-  "b085a81859de5506": {
-   "city": "Hal Qormi",
-   "from": "05 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- BELT VALLETTA",
-    "TRIQ IN- NASSAB",
-    "SQAQ TAL- ARMAL",
-    "TRIQ IL- FURNAR",
-    "TRIQ IR- RAGHAJ",
-    "TRIQ MARCO MONTEBELLO"
-   ],
-   "to": "05 December 2026 12:00"
-  },
   "b72512ff7ec84704": {
    "city": "Il-Mosta",
    "from": "07 December 2026 08:00",
@@ -1354,16 +1296,6 @@
     "TRIQ L- ISPERANZA"
    ],
    "to": "07 December 2026 14:00"
-  },
-  "bdc8a3e884a09b2f": {
-   "city": "Marsaxlokk",
-   "from": "05 December 2026 09:00",
-   "streets": [
-    "HAL GINWI",
-    "TRIQ CADEO",
-    "TRIQ IT- 8 TA' MEJJU"
-   ],
-   "to": "05 December 2026 13:00"
   },
   "cba0792cdb3c71ef": {
    "city": "Paola",
@@ -1413,15 +1345,6 @@
     "WESGHET LEWIS V. FARRUGIA"
    ],
    "to": "06 December 2026 10:30"
-  },
-  "f0047cce72ce5cf4": {
-   "city": "San Pawl il-Bahar",
-   "from": "05 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- FEKRUNA",
-    "DAWRET IN- NAWFRAGJU"
-   ],
-   "to": "05 December 2026 15:00"
   },
   "ffc163001c9260e1": {
    "city": "Hal Qormi",
