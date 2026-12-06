@@ -1,138 +1,6 @@
 {
  "live": {},
  "planned": {
-  "42147": {
-   "CaseID": "42147",
-   "EndDate": "2026-12-04T07:00:00+01:00",
-   "StartDate": "2026-12-04T04:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "337",
-     "feeders": [
-      "manual",
-      "4",
-      "Unknown",
-      "1",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "337",
-     "feeders": [
-      "manual",
-      "4",
-      "Unknown",
-      "1",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "337",
-     "feeders": [
-      "manual",
-      "4",
-      "Unknown",
-      "1",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "337",
-     "feeders": [
-      "manual",
-      "4",
-      "Unknown",
-      "1",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "337",
-     "feeders": [
-      "manual",
-      "4",
-      "Unknown",
-      "1",
-      "SL"
-     ]
-    }
-   ],
-   "transformers_sha256": "e26ed13ecea38627ceccfd45b3f545e0a54b71a6cd5b865fb3f971a3af17fbb5"
-  },
-  "42159": {
-   "CaseID": "42159",
-   "EndDate": "2026-12-04T09:00:00+01:00",
-   "StartDate": "2026-12-04T08:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "1499",
-     "feeders": [
-      "70",
-      "90",
-      "3",
-      "4",
-      "2",
-      "1"
-     ]
-    },
-    {
-     "TransformerId": "1499",
-     "feeders": [
-      "70",
-      "90",
-      "3",
-      "4",
-      "2",
-      "1"
-     ]
-    },
-    {
-     "TransformerId": "1499",
-     "feeders": [
-      "70",
-      "90",
-      "3",
-      "4",
-      "2",
-      "1"
-     ]
-    },
-    {
-     "TransformerId": "1499",
-     "feeders": [
-      "70",
-      "90",
-      "3",
-      "4",
-      "2",
-      "1"
-     ]
-    },
-    {
-     "TransformerId": "1499",
-     "feeders": [
-      "70",
-      "90",
-      "3",
-      "4",
-      "2",
-      "1"
-     ]
-    },
-    {
-     "TransformerId": "1499",
-     "feeders": [
-      "70",
-      "90",
-      "3",
-      "4",
-      "2",
-      "1"
-     ]
-    }
-   ],
-   "transformers_sha256": "fd59e750cf412a0ac7133de6618054fdd674823cb0207d06ae2e15881c4d2018"
-  },
   "42169": {
    "CaseID": "42169",
    "EndDate": "2026-12-09T13:00:00+01:00",
@@ -145,7 +13,7 @@
      ]
     }
    ],
-   "transformers_sha256": "0ff741e8f427f7032ca47cc94e414083c171b51f02f7efdc830a8dcb5409fdff"
+   "transformers_sha256": "89542cf8167c74a725c4dcb38f2ccfe719d820abeeac035a392be0cb4c75b344"
   },
   "42172": {
    "CaseID": "42172",
@@ -159,7 +27,7 @@
      ]
     }
    ],
-   "transformers_sha256": "bd58940510891182949dc50a198d30a94e6c3b4a47078b3d1e0e2d166975aa28"
+   "transformers_sha256": "11b7fad3e81c66f6efcd56c04ccb22907c14c2e9e4439657b85f7a7e00ff4f6a"
   },
   "42173": {
    "CaseID": "42173",
@@ -173,27 +41,7 @@
      ]
     }
    ],
-   "transformers_sha256": "147fed589ee6c20c7446f962ad83f41bdc6a0253bf84c8a27e423415408efeb6"
-  },
-  "42176": {
-   "CaseID": "42176",
-   "EndDate": "2026-12-04T11:00:00+01:00",
-   "StartDate": "2026-12-04T07:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "361",
-     "feeders": [
-      "2"
-     ]
-    },
-    {
-     "TransformerId": "917",
-     "feeders": [
-      "2"
-     ]
-    }
-   ],
-   "transformers_sha256": "4fee3178356836ebf38399c0b0072ec545aab6274bd29d8aa22264662ab3a9b1"
+   "transformers_sha256": "a4e5a744e47f4fbf7331198cbbb1049b66102e0230fa0f455be8c5bbc8cc1ce4"
   },
   "42177": {
    "CaseID": "42177",
@@ -267,7 +115,7 @@
      ]
     }
    ],
-   "transformers_sha256": "92da556ff296f8dd56469356dad50f817494663608a5f5e5eb839f9e9a97c7da"
+   "transformers_sha256": "0683cdd68678f48f6672f8e15414751d50db3f941ac0807b95fd3349f1018ca0"
   },
   "42178": {
    "CaseID": "42178",
@@ -341,7 +189,7 @@
      ]
     }
    ],
-   "transformers_sha256": "0504922f909547f4763b1f33bc99f0376df8eaaa0d8193ba80feb168dae6478e"
+   "transformers_sha256": "d16370c4db53f89d79e93be9129929824f556b2c86d848f32415c9b43d2c7252"
   },
   "42179": {
    "CaseID": "42179",
@@ -355,49 +203,7 @@
      ]
     }
    ],
-   "transformers_sha256": "ec42a827500748e875826a6c049245ccda4b046d872b66ccec4092fe92088163"
-  },
-  "42181": {
-   "CaseID": "42181",
-   "EndDate": "2026-12-04T12:00:00+01:00",
-   "StartDate": "2026-12-04T07:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "1122",
-     "feeders": [
-      "5"
-     ]
-    }
-   ],
-   "transformers_sha256": "b660623012ba8099e1b8968a654a462c488dc7cdd38c9c0a8232b85a456438a7"
-  },
-  "42182": {
-   "CaseID": "42182",
-   "EndDate": "2026-12-04T12:00:00+01:00",
-   "StartDate": "2026-12-04T07:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "1122",
-     "feeders": [
-      "5"
-     ]
-    }
-   ],
-   "transformers_sha256": "b660623012ba8099e1b8968a654a462c488dc7cdd38c9c0a8232b85a456438a7"
-  },
-  "42183": {
-   "CaseID": "42183",
-   "EndDate": "2026-12-04T08:00:00+01:00",
-   "StartDate": "2026-12-04T05:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "1535",
-     "feeders": [
-      "1"
-     ]
-    }
-   ],
-   "transformers_sha256": "48ab8900f904c799ebaa1d4bb45263b87a114dd9ad8f18afdbf02c30fc3862bb"
+   "transformers_sha256": "3dd1b0a57581f3c584091b8c67c1aa2230b33c875c4e4b942c28c7ddd4f045fa"
   },
   "42185": {
    "CaseID": "42185",
@@ -411,7 +217,7 @@
      ]
     }
    ],
-   "transformers_sha256": "3753a5f9a036a51d10c244b78ec85423b87307a0b3a2ad8025b64cc429824d70"
+   "transformers_sha256": "a7a25752638dac0167a9a11154f0d31881bc4942cbc32eee2aa848772f2b38f7"
   },
   "42186": {
    "CaseID": "42186",
@@ -425,7 +231,7 @@
      ]
     }
    ],
-   "transformers_sha256": "f4d543d1b310e7553b9a7360d6615795d076f4e5e2fcdb9b4a7a22f5826cd33f"
+   "transformers_sha256": "3c526b5920ac43b01d5c03a818064208ae9e221312a5f779cd52afaa930c1526"
   },
   "42188": {
    "CaseID": "42188",
@@ -447,7 +253,7 @@
      ]
     }
    ],
-   "transformers_sha256": "54feb6ae0cabe9c4d6883b36a8ca03ed4877435b22bf9b6be610c771c40c4fa8"
+   "transformers_sha256": "daa29e44528ab47121424e7858349c1992fb5a862f9237c82c482835cb0f5903"
   },
   "42191": {
    "CaseID": "42191",
@@ -461,7 +267,7 @@
      ]
     }
    ],
-   "transformers_sha256": "95efd23b1e038e7a036468584068a80fbce09bbeb360a6e0b8ef5421f328136e"
+   "transformers_sha256": "541b2cb28a4bde5317947666c3e16a252aceeb81a21697e5c8c2dc8d38de0606"
   },
   "42193": {
    "CaseID": "42193",
@@ -573,29 +379,7 @@
      ]
     }
    ],
-   "transformers_sha256": "89f4cab82ee98ed4c5b6ee66dd4c01b40d919b042b704dfb8faf42b1523f380f"
-  },
-  "42194": {
-   "CaseID": "42194",
-   "EndDate": "2026-12-04T14:00:00+01:00",
-   "StartDate": "2026-12-04T07:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "644",
-     "feeders": [
-      "3",
-      "8"
-     ]
-    },
-    {
-     "TransformerId": "644",
-     "feeders": [
-      "3",
-      "8"
-     ]
-    }
-   ],
-   "transformers_sha256": "c902a2d085f314188ab73894f284fa26c86f46eb16148096c38eefff38228246"
+   "transformers_sha256": "c5d61cfdc466fc294d042a24be61e17d184332647626d7aae3a68de60f7a2d4a"
   },
   "42196": {
    "CaseID": "42196",
@@ -609,7 +393,7 @@
      ]
     }
    ],
-   "transformers_sha256": "ec88ec13ded14cbe698e3d25041587d874d152deb3b267a69e803ee1be4c5b61"
+   "transformers_sha256": "5af47b29314262e9421ce6ea4b2bb8ff618d875290fb1ede9fb8b549bc1147bc"
   },
   "42197": {
    "CaseID": "42197",
@@ -623,21 +407,7 @@
      ]
     }
    ],
-   "transformers_sha256": "ee5c6ee5b92de195d11b5f65377a26bd13167c63b62f264259e4f0e1cd00f7cf"
-  },
-  "42198": {
-   "CaseID": "42198",
-   "EndDate": "2026-12-04T13:00:00+01:00",
-   "StartDate": "2026-12-04T07:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "119",
-     "feeders": [
-      "14"
-     ]
-    }
-   ],
-   "transformers_sha256": "fd10918cd73dfdbc1750eb980b07103b1d8d97e5f3b2e4d16b589fd5c2e87d27"
+   "transformers_sha256": "fa48be438f3c48570d8751c979ae9187fd23e4ed77ea0233afc62f4b28acdff6"
   },
   "42199": {
    "CaseID": "42199",
@@ -667,20 +437,6 @@
    ],
    "transformers_sha256": "19deeb50f61a6777da9e1c07da3242392e96240fffd7a3308a720917b7e500f4"
   },
-  "42201": {
-   "CaseID": "42201",
-   "EndDate": "2026-12-04T10:00:00+01:00",
-   "StartDate": "2026-12-04T04:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "688",
-     "feeders": [
-      "10"
-     ]
-    }
-   ],
-   "transformers_sha256": "f0cbce5ee62f5af09f73d980f262e9270b6877b611b30eeabe764b4ae72b300d"
-  },
   "42202": {
    "CaseID": "42202",
    "EndDate": "2026-12-10T13:00:00+01:00",
@@ -693,7 +449,7 @@
      ]
     }
    ],
-   "transformers_sha256": "c9cfae15fc375022a9b0b02bcf6eaa07b20536e45ca8f729942cc40a3e747d94"
+   "transformers_sha256": "7a636a86db8e8085390ee45251dd8e535b5d57f2919f7d39a104bbd4d93b2eb4"
   },
   "42203": {
    "CaseID": "42203",
@@ -707,155 +463,7 @@
      ]
     }
    ],
-   "transformers_sha256": "cf7e3d5bb77b756ddfaacdd25fed30657ca615bfe9bfdbf4755d842e633f3e31"
-  },
-  "42205": {
-   "CaseID": "42205",
-   "EndDate": "2026-12-04T12:00:00+01:00",
-   "StartDate": "2026-12-04T07:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "793",
-     "feeders": [
-      "9"
-     ]
-    }
-   ],
-   "transformers_sha256": "fbb58fe1a25847612b02c0d05e7bf127750312fa61b0e57302f7b8fe95abd52c"
-  },
-  "42206": {
-   "CaseID": "42206",
-   "EndDate": "2026-12-04T07:00:00+01:00",
-   "StartDate": "2026-12-04T04:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    },
-    {
-     "TransformerId": "598",
-     "feeders": [
-      "1",
-      "12",
-      "3",
-      "8",
-      "2",
-      "10",
-      "4",
-      "9",
-      "SL"
-     ]
-    }
-   ],
-   "transformers_sha256": "d5593f1a90731852c72657f0ff3443df27e0faddc8e9128adb4e02912191478b"
+   "transformers_sha256": "dcb61db8703d7b9f0ae2501af59fbb5fb3358951646ec5ef73243f8bd32ed1a5"
   },
   "42207": {
    "CaseID": "42207",
@@ -869,7 +477,7 @@
      ]
     }
    ],
-   "transformers_sha256": "fcb26c0ec216e5a3f03d9785f60b04b5d039488d5e15f0b861615e566cf0a475"
+   "transformers_sha256": "53729659b26a145f2077a70b07aad9c9b2348e7bce200c8ae2da3d83d75d4fef"
   },
   "42208": {
    "CaseID": "42208",
@@ -883,21 +491,7 @@
      ]
     }
    ],
-   "transformers_sha256": "24beae64230549b5fb22b15bbf3a8c6375da538da5831da9133bfe4a554e142e"
-  },
-  "42209": {
-   "CaseID": "42209",
-   "EndDate": "2026-12-04T12:00:00+01:00",
-   "StartDate": "2026-12-04T08:00:00+01:00",
-   "transformers": [
-    {
-     "TransformerId": "939",
-     "feeders": [
-      "11"
-     ]
-    }
-   ],
-   "transformers_sha256": "e819157b337de00f91bc3c533b06ad14e13c85ad80d721f75be268e0735894bc"
+   "transformers_sha256": "91f7cdafc9651c91fa2bec3f41264d2d182777267fd96ae88e317c8d3b0f7a29"
   },
   "42210": {
    "CaseID": "42210",
@@ -911,7 +505,7 @@
      ]
     }
    ],
-   "transformers_sha256": "7695f38f99eeaaf6ff64cccbcd771a932eac536f5152def12c87b4753d679795"
+   "transformers_sha256": "500359605a8ec968b01a5028903076da60f28fcc77d507db3619efb04140bc9b"
   },
   "42211": {
    "CaseID": "42211",
@@ -925,7 +519,7 @@
      ]
     }
    ],
-   "transformers_sha256": "92c5ddd2e2780434d10c88bddfff4a2a0d2a865d1638798d862c6760409d8bd0"
+   "transformers_sha256": "986acc9d278a95d418fdfd79989ca09c0119d71543879279f2768dd165d472de"
   },
   "42212": {
    "CaseID": "42212",
@@ -939,7 +533,7 @@
      ]
     }
    ],
-   "transformers_sha256": "9d95f5a736af955b891e1937b20a6e8ca70f6b1c8b46018e1fdac815b17e77d0"
+   "transformers_sha256": "54d2a430edbdf8d9d028ebff9d7d3419c161d6b4f6475051064e39525964844b"
   },
   "42213": {
    "CaseID": "42213",
@@ -953,7 +547,7 @@
      ]
     }
    ],
-   "transformers_sha256": "8315eace636bed85fd65e388f169ca3faa3f844d0fcb47294a0f142f406b0314"
+   "transformers_sha256": "de467f23b0d32ff6dae372cbc5bdf0e7d8eae5ccf83d7e28c0c28ecd95211f79"
   },
   "42214": {
    "CaseID": "42214",
@@ -967,7 +561,7 @@
      ]
     }
    ],
-   "transformers_sha256": "3f692d54422608b691cd6dabdf57be5e25250d4044b5596908e75b91d42726d0"
+   "transformers_sha256": "8bed5bf67bf671b96464d56064510285e9a7601b991f4460cd5dd1f9cd3f0e79"
   },
   "42215": {
    "CaseID": "42215",
@@ -981,7 +575,7 @@
      ]
     }
    ],
-   "transformers_sha256": "72781a1b4df9e00237b9f2c49fd0bdf1376e40f960fd47e74aa48cafcdf4b0b0"
+   "transformers_sha256": "5c4f131784159b8f74680a8a18c055a6b67691bdc6e7018aad5c443172c7fec8"
   },
   "42216": {
    "CaseID": "42216",
@@ -995,7 +589,7 @@
      ]
     }
    ],
-   "transformers_sha256": "7564390eef2a245e1bddbfce7a0f633ea63a9e43dc95385cdc194eb218ef2f85"
+   "transformers_sha256": "08e8b1a53f1b9a592d4b8c55d577900117d923b67e950f6b340caaf3b7d48d2a"
   },
   "42217": {
    "CaseID": "42217",
@@ -1009,7 +603,7 @@
      ]
     }
    ],
-   "transformers_sha256": "e3878bfff8664a799c5862bca7514dbce0245ffca105b8ac4a3e8dd22ec6ca3c"
+   "transformers_sha256": "95858e68f619b4553b225fb8ed1bb11edf509fd8be4ea8dcdea30cef0fd085bc"
   },
   "42218": {
    "CaseID": "42218",
@@ -1023,7 +617,7 @@
      ]
     }
    ],
-   "transformers_sha256": "713d0f11fa997b0c1999dd9b7ed9f6d84b4fab4fa1f5acf95d89837866abe7f7"
+   "transformers_sha256": "440b28c45e9256fb596cf0ccafe4813914406e1f95377c0f8c9ae45608914a4f"
   },
   "42219": {
    "CaseID": "42219",
@@ -1037,7 +631,7 @@
      ]
     }
    ],
-   "transformers_sha256": "4851a7b691d72f95cbe872e6f24a6ab3cc662161fbf4648100854b94ce7e0e46"
+   "transformers_sha256": "d8f522d4aac8334e49845872c7dd00a5ecb67e80e5fbd83154d3f303ec10af70"
   },
   "42220": {
    "CaseID": "42220",
@@ -1059,7 +653,7 @@
      ]
     }
    ],
-   "transformers_sha256": "ae75e893e1e84bba4ac4dcb23c94019ae79d2fc493c98011fa9b4a4816127927"
+   "transformers_sha256": "621aa60e5f6efec05533113b793d3688dc3ef7ede5465063c9c3a1a54edf9ba4"
   },
   "42221": {
    "CaseID": "42221",
@@ -1073,7 +667,7 @@
      ]
     }
    ],
-   "transformers_sha256": "e22fcbd68e16b637f024b5b44db2124c4290f9d13a086624fb9d3839ec35a714"
+   "transformers_sha256": "900a3e1a889a4276714fb5d5f9896246a28bb562b8c67960199eec860d1d0f30"
   },
   "42222": {
    "CaseID": "42222",
@@ -1087,7 +681,7 @@
      ]
     }
    ],
-   "transformers_sha256": "be526c9507e1aed1ccffaa4c6dd2a9f97fed28e9e533ec0f356ee755793483e9"
+   "transformers_sha256": "7b44c04de71ea7a34c0baf7d4f03eff29b8908c63c8d69a77ae929992e92b810"
   },
   "42223": {
    "CaseID": "42223",
@@ -1101,7 +695,7 @@
      ]
     }
    ],
-   "transformers_sha256": "d31b81dcbe362f5f67c959022a1b2e37afeb9738697fd20654300a73a569466c"
+   "transformers_sha256": "126aa7bd8fd10e26de79d4c45e393ddd01e0f15b5182b4b9ed79f4b1f68575bc"
   }
  },
  "planned_page": {
