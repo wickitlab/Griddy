@@ -766,15 +766,6 @@
    ],
    "to": "10 December 2026 13:30"
   },
-  "4a9784afe3fecb7f": {
-   "city": "San Giljan",
-   "from": "06 December 2026 08:00",
-   "streets": [
-    "IX-XATT TA' SAN GORG",
-    "TRIQ EMMANUELE DECELIS"
-   ],
-   "to": "06 December 2026 10:30"
-  },
   "4e54304cc69dfef5": {
    "city": "Tas-Sliema",
    "from": "07 December 2026 08:30",
@@ -807,15 +798,6 @@
    ],
    "to": "10 December 2026 09:30"
   },
-  "5b5cb5ea5db864ef": {
-   "city": "L-Imsida",
-   "from": "06 December 2026 07:00",
-   "streets": [
-    "TRIQ L- IMHALLEF PAOLO DEBONO",
-    "TRIQ MONS. CARMELO ZAMMIT"
-   ],
-   "to": "06 December 2026 11:30"
-  },
   "794984a6676bca03": {
    "city": "Tas-Sliema",
    "from": "07 December 2026 08:30",
@@ -844,18 +826,6 @@
     "TRIQ JOHNNY CATANIA"
    ],
    "to": "09 December 2026 13:30"
-  },
-  "94b6d10066f682c0": {
-   "city": "Birkirkara",
-   "from": "06 December 2026 07:00",
-   "streets": [
-    "TRIQ SANT' ANTNIN",
-    "TRIQ SALVU PSAILA",
-    "TRIQ A. CUSCHIERI",
-    "TRIQ FLEUR-DE-LYS",
-    "TRIQ MADRE MARIA THERESA SPINELLI"
-   ],
-   "to": "06 December 2026 17:00"
   },
   "a96137c2c67965c4": {
    "city": "Hal Ghaxaq",
@@ -925,20 +895,6 @@
     "TRIQ BIRKIRKARA"
    ],
    "to": "07 December 2026 12:30"
-  },
-  "ec84bfda327153be": {
-   "city": "Pembroke",
-   "from": "06 December 2026 08:00",
-   "streets": [
-    "TRIQ L- IMHALLEF WILLIAM HARDING",
-    "TRIQ MEDJEZ",
-    "TRIQ PIETRU D' ARMENIA",
-    "TRIQ BURMA",
-    "TRIQ IL- PROFS WALTER GANADO",
-    "WESGHET GEORGE PORTANIER",
-    "WESGHET LEWIS V. FARRUGIA"
-   ],
-   "to": "06 December 2026 10:30"
   },
   "ffc163001c9260e1": {
    "city": "Hal Qormi",
