@@ -1166,27 +1166,6 @@
    ],
    "to": "29 December 2026 16:00"
   },
-  "2175b0b50ab5e1fb": {
-   "city": "Haz-Zebbug",
-   "from": "16 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- GRAZZJA",
-    "TRIQ IL- PROF. DANIEL CALLUS",
-    "TRIQ F. FARRUGIA",
-    "TRIQ FRANGISK ZAHRA",
-    "TRIQ IL- QUBBAJT",
-    "TRIQ IL- MITHNA"
-   ],
-   "to": "16 December 2026 12:00"
-  },
-  "2a8167736b6d1bfb": {
-   "city": "San Pawl il-Bahar",
-   "from": "16 December 2026 08:00",
-   "streets": [
-    "TRIQ J. QUINTINUS"
-   ],
-   "to": "16 December 2026 13:00"
-  },
   "2f348aafbafdae1c": {
    "city": "Tal-Pietà",
    "from": "17 December 2026 08:30",
@@ -1194,14 +1173,6 @@
     "TRIQ QRAJTEN"
    ],
    "to": "17 December 2026 14:00"
-  },
-  "32ff0b81d391c335": {
-   "city": "Is-Siggiewi",
-   "from": "16 December 2026 06:00",
-   "streets": [
-    "TRIQ SANTU KRISTU TAL-GHOLJA"
-   ],
-   "to": "16 December 2026 16:00"
   },
   "361f0c3b5470f5fc": {
    "city": "Haz-Zabbar",
@@ -1272,17 +1243,6 @@
    ],
    "to": "18 December 2026 14:30"
   },
-  "5db506ae503f19d4": {
-   "city": "Birkirkara",
-   "from": "16 December 2026 08:00",
-   "streets": [
-    "TRIQ L. CASOLANI",
-    "TRIQ IL- GIRASOL",
-    "TA' PARIS",
-    "BLOKK B"
-   ],
-   "to": "16 December 2026 13:00"
-  },
   "67918d756d962867": {
    "city": "L-Imgarr",
    "from": "18 December 2026 07:00",
@@ -1292,28 +1252,6 @@
     "TRIQ IL- FUHHAR L-AHMAR"
    ],
    "to": "18 December 2026 13:00"
-  },
-  "6a8771b46f66a81e": {
-   "city": "Ir-Rabat, Ghawdex",
-   "from": "16 December 2026 08:00",
-   "streets": [
-    "TRIQ TAL- MADLIENA",
-    "TRIQ GANNI VASSALLO",
-    "TRIQ IL- KAPUCCINI",
-    "TRIQ L- IMGHALLEM",
-    "TRIQ FORN IL-GIR"
-   ],
-   "to": "16 December 2026 16:00"
-  },
-  "6d99e3d4872c65b2": {
-   "city": "Il-Fgura",
-   "from": "16 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- LIEDNA",
-    "TRIQ L- GHOLLIEQ",
-    "TRIQ SAN PIETRU"
-   ],
-   "to": "16 December 2026 12:00"
   },
   "78f1a026087fbdf3": {
    "city": "Il-Birgu",
@@ -1383,31 +1321,6 @@
    ],
    "to": "17 December 2026 11:00"
   },
-  "8b77a8d33c3f9706": {
-   "city": "Haz-Zebbug",
-   "from": "16 December 2026 07:00",
-   "streets": [
-    "TRIQ MIKIELANG SAPIANO",
-    "TRIQ BATU",
-    "TRIQ L- GHASFURA",
-    "TRIQ L- GHASFURA",
-    "SQAQ NRU. 1",
-    "TRIQ SANTA MARIJA",
-    "TRIQ SALVU ATTARD"
-   ],
-   "to": "16 December 2026 12:00"
-  },
-  "a5408a0cc5d44e39": {
-   "city": "Il-Qrendi",
-   "from": "16 December 2026 07:00",
-   "streets": [
-    "TRIQ DWARDU BORG",
-    "TRIQ L- IMQABBA",
-    "TRIQ SANTA KATERINA",
-    "TRIQ DUN NERIK MAHONEY"
-   ],
-   "to": "16 December 2026 12:00"
-  },
   "af224a13aa3e7557": {
    "city": "Il-Mellieha",
    "from": "18 December 2026 08:30",
@@ -1417,14 +1330,6 @@
     "TRIQ IL- FIDWA TAL-ILSIERA"
    ],
    "to": "18 December 2026 14:30"
-  },
-  "b5673c0cdcdc5e30": {
-   "city": "Il-Mosta",
-   "from": "16 December 2026 03:30",
-   "streets": [
-    "TRIQ IN- NAGGAR"
-   ],
-   "to": "16 December 2026 09:30"
   },
   "b9b4f90ebd164c08": {
    "city": "Haz-Zabbar",
@@ -1443,22 +1348,6 @@
     "TREJQET IL- PALMA"
    ],
    "to": "21 December 2026 14:30"
-  },
-  "c20db1d9967d7102": {
-   "city": "L-Imqabba",
-   "from": "16 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- PAL",
-    "TRIQ IL- MADONNA TAL-GILJU",
-    "TRIQ SANTA KATARINA",
-    "MISRAH IL- MISSJONI Z-ZGHIRA",
-    "TRIQ ANNETTO A. CARUANA",
-    "TRIQ TAS- SEJBA",
-    "TRIQ DUN GIACOMO TORTELLA",
-    "TRIQ IL- BARUMBARA",
-    "TRIQ L- AHWA GHIGO"
-   ],
-   "to": "16 December 2026 15:00"
   },
   "c8ed01b49e47a07e": {
    "city": "Hal Qormi",
@@ -1482,18 +1371,6 @@
    ],
    "to": "18 December 2026 13:00"
   },
-  "d4087068d0024744": {
-   "city": "Hal Ghaxaq",
-   "from": "16 December 2026 07:00",
-   "streets": [
-    "TRIQ GAMMARI DALLI",
-    "TRIQ SANTA MARIJA",
-    "TRIQ IL- GISTAKOR",
-    "SQAQ MEJLAQ",
-    "TRIQ TAL- BARKLOR"
-   ],
-   "to": "16 December 2026 13:00"
-  },
   "d48cb0717bcef081": {
    "city": "H’Attard",
    "from": "21 December 2026 07:00",
@@ -1515,17 +1392,6 @@
     "TRIQ IL- LINJA"
    ],
    "to": "21 December 2026 11:00"
-  },
-  "dba005ac0edea0e1": {
-   "city": "Ta’ Sannat",
-   "from": "16 December 2026 08:30",
-   "streets": [
-    "TRIQ TA' CENC",
-    "TRIQ SANTA MARIJA",
-    "TRIQ DUN XAND AQUILINA",
-    "TRIQ TAL- MOXA"
-   ],
-   "to": "16 December 2026 14:00"
   },
   "dcb7e5ba52fc69ab": {
    "city": "Is-Swieqi",
@@ -1566,18 +1432,6 @@
     "PJAZZETTA 10 TA' DICEMBRU"
    ],
    "to": "29 December 2026 16:00"
-  },
-  "e4ea75803c458178": {
-   "city": "Il-Mosta",
-   "from": "16 December 2026 03:30",
-   "streets": [
-    "TRIQ IL- FORTIZZA",
-    "TRIQ IL- PIZATUR",
-    "TRIQ IL- LANDIER",
-    "TRIQ IL- MASTRUDAXXA",
-    "TRIQ IL- HADDIED"
-   ],
-   "to": "16 December 2026 09:00"
   },
   "e6fc0dcf4c9c51df": {
    "city": "Il-Mellieha",
