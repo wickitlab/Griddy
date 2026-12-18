@@ -13,7 +13,7 @@
      ]
     }
    ],
-   "transformers_sha256": "01c498e76f9f52185b06fbf73499a9617e4560daeb131358eb51056504c32b4c"
+   "transformers_sha256": "170cadacf7b77c3c7d3a262d81eec19ec91888b2f93aba78becb5af93f0b811c"
   },
   "42235": {
    "CaseID": "42235",
@@ -33,7 +33,7 @@
      ]
     }
    ],
-   "transformers_sha256": "e8241b143e3c39a36f410bfcf3466fdf192c3f018bb9911160e2675a81dd1ee3"
+   "transformers_sha256": "f7b066db1ffaccb6524bb9db881027f6cee7c4b4dae8c56045b6ab0793324788"
   },
   "42261": {
    "CaseID": "42261",
@@ -47,7 +47,7 @@
      ]
     }
    ],
-   "transformers_sha256": "98f1d3517278460f2c0832e4a252048fb27d3b263a3405091ab37304e0b8539a"
+   "transformers_sha256": "85ad5a30dae70b8d7dadd8acde36766f7a7531b102461cd2ed05e69df47a86f7"
   },
   "42275": {
    "CaseID": "42275",
@@ -91,7 +91,7 @@
      ]
     }
    ],
-   "transformers_sha256": "7b208616e27f6775f47d58c1c47c5f075c03fd55b4980cc924d6da111f9d880f"
+   "transformers_sha256": "2ac86e63b7cedbeea60ba0ea3c2aa6a97feb9ffc8457f29d8b25c0b16988d682"
   },
   "42293": {
    "CaseID": "42293",
@@ -105,7 +105,7 @@
      ]
     }
    ],
-   "transformers_sha256": "338ebf747c529611129cdd717b5b054171de398da3948dd78def8825933b93f5"
+   "transformers_sha256": "ccb359fab8f7bf5657941a82b29d768a05767aed6811f3ca5ba606fabd4319ec"
   },
   "42301": {
    "CaseID": "42301",
@@ -127,7 +127,7 @@
      ]
     }
    ],
-   "transformers_sha256": "81cf1b8f99d60ab0f431252a01723b038e06d24fe47215dd246f96f56345be21"
+   "transformers_sha256": "8acc1a4b544fd4794c620f0e495b72bfb02bf80dab515c9e86f4547dcb4de01f"
   },
   "42302": {
    "CaseID": "42302",
@@ -155,7 +155,7 @@
      ]
     }
    ],
-   "transformers_sha256": "1c7d0106d485d4581bb57122cdd037ba1db1d1d27c692c2c9669f0903a9e7612"
+   "transformers_sha256": "af693c1e46614ff8250c912cf61c57c958eb26b3af23648701c250079b4e2ac6"
   },
   "42309": {
    "CaseID": "42309",
@@ -169,7 +169,7 @@
      ]
     }
    ],
-   "transformers_sha256": "0288bd262c30c93d9bf77946341e2c5dd3a5a0e19ff43c8c7da136bdebef589a"
+   "transformers_sha256": "803c9370dbd00888b6cca5ee26894c1bd9753ab8cd9d6343fadb4fefe3e5814b"
   },
   "42311": {
    "CaseID": "42311",
@@ -183,7 +183,7 @@
      ]
     }
    ],
-   "transformers_sha256": "75890452cdbdac8c75ef2c44cb1bf6746e9a16f63510ce6de3017317fdd65c2a"
+   "transformers_sha256": "f34fc159cee53b0a724adc6b69f5271fbf3cbb6cdf79f2bc87a981c07ee901ec"
   },
   "42314": {
    "CaseID": "42314",
@@ -211,7 +211,7 @@
      ]
     }
    ],
-   "transformers_sha256": "511f9ba5b9907a751365a0c3e05ea0de9dbf1f50d362159bffdca51ca01b5754"
+   "transformers_sha256": "803c9370dbd00888b6cca5ee26894c1bd9753ab8cd9d6343fadb4fefe3e5814b"
   },
   "42316": {
    "CaseID": "42316",
@@ -225,7 +225,7 @@
      ]
     }
    ],
-   "transformers_sha256": "9df78b105a7036264babd596bcaf2d23e1898bdc3d23253fa95bdf6a471236f4"
+   "transformers_sha256": "ed696725ee91150632e96459fdc40b2fa4f044c4b43e21d79df62344e304bd91"
   },
   "42317": {
    "CaseID": "42317",
@@ -239,7 +239,7 @@
      ]
     }
    ],
-   "transformers_sha256": "c1238f04d161fc32f53268806817853849c14f4726c404373fdbc120f30359f3"
+   "transformers_sha256": "c6dbb322cdad6c82edf1b36b3b3e01005d576a807ffafc978ba3e9e63f1ec069"
   },
   "42318": {
    "CaseID": "42318",
@@ -351,7 +351,7 @@
      ]
     }
    ],
-   "transformers_sha256": "b30560a6850a86585e975a249497fcb49895b6891a7662d6ab69b7720b80a2d3"
+   "transformers_sha256": "03bf8a298745864b7ac5a08085e4961a61c0e6453ed49a2a2183181df0e8ecbe"
   },
   "42319": {
    "CaseID": "42319",
@@ -365,7 +365,7 @@
      ]
     }
    ],
-   "transformers_sha256": "b0e133e1e1b38e9b6783ff960ca34c4c5194a7390079c41c21da61ec8ea1a458"
+   "transformers_sha256": "bc980e4be162cfc7afe7f6bbc0dc2820c40698f56b9331332002b76c0ff03424"
   },
   "42320": {
    "CaseID": "42320",
@@ -379,7 +379,7 @@
      ]
     }
    ],
-   "transformers_sha256": "59b73280fcc57d60412edfd96c1f5a43e90a2338ba5fc66f569dc0721cd2b039"
+   "transformers_sha256": "d323dbc0d4a95372c1545af2ed197497b92fdf04b86f8f04cd649dfc1fafe040"
   },
   "42321": {
    "CaseID": "42321",
@@ -393,7 +393,7 @@
      ]
     }
    ],
-   "transformers_sha256": "d2307deb3ece091d72904be8f713e1b5acfeadb03f8fbac5f899f5df52549314"
+   "transformers_sha256": "0d7fc25052a817acdfa6ec0ab0772c11e2989084621e1de171fceaf3ae1e26c6"
   },
   "42322": {
    "CaseID": "42322",
@@ -407,7 +407,7 @@
      ]
     }
    ],
-   "transformers_sha256": "b82da3833ecd8d1e2f38e065440d1335a9395a69cb0069d604182b2375713ecb"
+   "transformers_sha256": "55ac88eb340adae30e4f445d7ac267d4663bb02e0eccdda657b85fdedcd3b823"
   },
   "42323": {
    "CaseID": "42323",
@@ -421,7 +421,7 @@
      ]
     }
    ],
-   "transformers_sha256": "1ba239d7b9f3ff3c5e384a1bb58a40c3235c5b3b63f9559c82d2398ed7cbee1f"
+   "transformers_sha256": "76508c757d84ceea4af3cba52e493ca375ace7b4176d2a83586bb92250f327ad"
   },
   "42324": {
    "CaseID": "42324",
@@ -555,7 +555,7 @@
      ]
     }
    ],
-   "transformers_sha256": "3d0fcbc4665a3e8bd072c8d45109297f386f482147de4fe5100664e0a5c2a3ae"
+   "transformers_sha256": "6d899afaf924cfb99f68c610d4c233efd35c2d7167b922c2ef1a6c76553f89d1"
   },
   "42325": {
    "CaseID": "42325",
@@ -569,7 +569,7 @@
      ]
     }
    ],
-   "transformers_sha256": "1d2cf8fcb1a0f72e0f3f2935b79082d310d766e62606aa4dd8cbe20bb5485dba"
+   "transformers_sha256": "e6fb29f714d007636b25564ff12e6a32a61690825d23ca97b48b0ba499e63f7e"
   },
   "42326": {
    "CaseID": "42326",
@@ -703,7 +703,7 @@
      ]
     }
    ],
-   "transformers_sha256": "e412a355163fd5e7c194a32003734b40d7ba15ccfd4c0b3f98d9db868617229b"
+   "transformers_sha256": "361501cde9a2073083c448c3b291b4134834e1d144433588771762b7fe0d7a4e"
   },
   "42327": {
    "CaseID": "42327",
@@ -717,7 +717,7 @@
      ]
     }
    ],
-   "transformers_sha256": "02d4aa3a68dd923515d46a4d4b701913cc5c717f9fc430a09394f61cca6fa8c0"
+   "transformers_sha256": "c7abd393e94688c18ca0bcc885c9791c8910731bcd041ea23b028019c604129f"
   },
   "42328": {
    "CaseID": "42328",
@@ -851,7 +851,7 @@
      ]
     }
    ],
-   "transformers_sha256": "69e1f66ee0724401aee84f1897c8ae120be829e2531aa4fa0af22bf8f36fed74"
+   "transformers_sha256": "e8a5c3e132d8bb1338dfd78f16190199e54b054f47e525ba78ce19c574a64128"
   },
   "42329": {
    "CaseID": "42329",
@@ -895,7 +895,7 @@
      ]
     }
    ],
-   "transformers_sha256": "3494b9f5578cda1082a0cfe8c220d4b5ea618a33e23594c0c3355902f6628dc4"
+   "transformers_sha256": "72d176c0467bb87d81305074de36708f02222ff9b5f3505675212c417d9b58cd"
   },
   "42330": {
    "CaseID": "42330",
@@ -909,7 +909,7 @@
      ]
     }
    ],
-   "transformers_sha256": "11acd458d6443118d5d89ab03e018963569f27a518b511088e64e813eb903d32"
+   "transformers_sha256": "2e6d2ab1abcc76472b344a35c6151c83c42bbed722cd492f6a4a55b1b52124cd"
   },
   "42331": {
    "CaseID": "42331",
@@ -923,7 +923,7 @@
      ]
     }
    ],
-   "transformers_sha256": "d400c905d30800530d5c7e882f3c776f658f83306c9b48889152c9a8435de852"
+   "transformers_sha256": "d447e33b855b0d862c295a33eb00cba441366d6a50d2e767ea7e424b42943d4d"
   },
   "42332": {
    "CaseID": "42332",
@@ -937,7 +937,7 @@
      ]
     }
    ],
-   "transformers_sha256": "a2fe7313ed4612d64e369c99f5ae62436f0761bcb32e4b88bf98bc6cfca55d81"
+   "transformers_sha256": "7a0d7695b928936aeae1500f7dd61941eb20fc8bbddde3db1d5a3cdb2109bba1"
   },
   "42333": {
    "CaseID": "42333",
@@ -951,7 +951,7 @@
      ]
     }
    ],
-   "transformers_sha256": "3d8327e412e8afcb23aa5dcf74564198198e357170c374bcaa0ed3a145179608"
+   "transformers_sha256": "ca4c55263943bf09a9f9eab2d5d28f106dead4257a62ac6c03c9fb3540655ee0"
   },
   "42334": {
    "CaseID": "42334",
@@ -965,7 +965,7 @@
      ]
     }
    ],
-   "transformers_sha256": "6c912241e44a7d2a33cb909463d24c57cd10ffacea14ce2fa54dee0d80e3ead5"
+   "transformers_sha256": "490f07fe597a4f50e881490e3d2d91b89638877db0a81acb6e1cc9d38b23cac4"
   },
   "42335": {
    "CaseID": "42335",
@@ -997,7 +997,445 @@
      ]
     }
    ],
-   "transformers_sha256": "907438bbc4e5119ef7939b05f2d69d074ac38ae9917f0fce67080d8704db1574"
+   "transformers_sha256": "ea519b487a33c0baa06039a10c2ce3fc208ebd17ca05b42460408f2f3e4d1150"
+  },
+  "42336": {
+   "CaseID": "42336",
+   "EndDate": "2026-12-21T13:00:00+01:00",
+   "StartDate": "2026-12-21T07:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "132",
+     "feeders": [
+      "8"
+     ]
+    }
+   ],
+   "transformers_sha256": "979cef6a4d6441263ff47d58d5cf2a5220bac8f157b0c26e1a91e2814b903cb2"
+  },
+  "42337": {
+   "CaseID": "42337",
+   "EndDate": "2026-12-22T13:00:00+01:00",
+   "StartDate": "2026-12-22T07:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "145",
+     "feeders": [
+      "2"
+     ]
+    }
+   ],
+   "transformers_sha256": "14a986f44f2665c18d370f64e7d3b4ca9f21a71fd50be5ed16525c87eefcdd01"
+  },
+  "42338": {
+   "CaseID": "42338",
+   "EndDate": "2026-12-23T06:00:00+01:00",
+   "StartDate": "2026-12-23T04:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    },
+    {
+     "TransformerId": "80",
+     "feeders": [
+      "15",
+      "2",
+      "12",
+      "3",
+      "5",
+      "9",
+      "8",
+      "6",
+      "1",
+      "10",
+      "14",
+      "SL",
+      "11",
+      "13",
+      "16",
+      "4",
+      "7"
+     ]
+    }
+   ],
+   "transformers_sha256": "1b0646a054616f1d3cb259a4405d71f45504f856432385aab3c170e4c0151e25"
+  },
+  "42339": {
+   "CaseID": "42339",
+   "EndDate": "2026-12-22T12:00:00+01:00",
+   "StartDate": "2026-12-22T07:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "327",
+     "feeders": [
+      "10"
+     ]
+    }
+   ],
+   "transformers_sha256": "0ab9deeb1736650969ae8613c4962f8869c560ca2a793bb4628062b9b53db1d0"
+  },
+  "42340": {
+   "CaseID": "42340",
+   "EndDate": "2026-12-23T12:00:00+01:00",
+   "StartDate": "2026-12-23T07:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "705",
+     "feeders": [
+      "4"
+     ]
+    }
+   ],
+   "transformers_sha256": "fbb124e668f4ef1199d9edbcc8307c32fc0eff872910d68bf75290187f2baf73"
   }
  },
  "planned_page": {
