@@ -1413,19 +1413,6 @@
   }
  },
  "planned_page": {
-  "06893a4f5619eb55": {
-   "city": "Il-Belt Valletta",
-   "from": "19 December 2026 07:00",
-   "streets": [
-    "TRIQ MELITA",
-    "TRIQ SAN GWANN",
-    "TRIQ SAN PAWL",
-    "TRIQ SANT' ORSLA",
-    "MISRAH KASTILJA",
-    "PJAZZA KASTILJA"
-   ],
-   "to": "19 December 2026 11:00"
-  },
   "0f57cf8cb6ebd42a": {
    "city": "Ir-Rabat, Ghawdex",
    "from": "29 December 2026 07:30",
@@ -1474,22 +1461,6 @@
     "TRIQ IT- TILLIERA"
    ],
    "to": "28 December 2026 13:30"
-  },
-  "4bc7a00aeb9e263c": {
-   "city": "L-Imgarr",
-   "from": "19 December 2026 07:00",
-   "streets": [
-    "AREA TA'MERENJU",
-    "TRIQ IL- BANJIJIET RUMANI",
-    "TRIQ SIR HARRY LUKE",
-    "TRIQ GHAJN TUFFIEHA",
-    "SQAQ TA' CIANTAR",
-    "SQAQ IN- NAHAL",
-    "TRIQ RIH IL-BARRIERA",
-    "TREJQET IL- BARRIERA",
-    "TRIQ IL- PALMA"
-   ],
-   "to": "19 December 2026 14:00"
   },
   "581f3c2bd50f2cb3": {
    "city": "Hal Safi",
