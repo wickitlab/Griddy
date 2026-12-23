@@ -1229,23 +1229,6 @@
    ],
    "to": "29 December 2026 16:00"
   },
-  "43fd36ed125725a8": {
-   "city": "Iz-Zurrieq",
-   "from": "22 December 2026 04:00",
-   "streets": [
-    "TRIQ PIETRU PAWL SAYDON",
-    "MISRAH MATTIA PRETI",
-    "TRIQ L- ARMERIJA",
-    "TRIQ DUN GUZEPP ZAMMIT",
-    "TRIQ CARMELO CARUANA",
-    "TRIQ STEFANO ZERAFA",
-    "TRIQ IC- COMBINI",
-    "TRIQ SAN BARTILMEW",
-    "TRIQ SANTA KATERINA",
-    "TRIQ IL- HADDIEMA"
-   ],
-   "to": "22 December 2026 06:00"
-  },
   "472e6a0590a577f6": {
    "city": "Hal Ghaxaq",
    "from": "28 December 2026 09:30",
@@ -1259,86 +1242,6 @@
     "TRIQ IT- TILLIERA"
    ],
    "to": "28 December 2026 13:30"
-  },
-  "581f3c2bd50f2cb3": {
-   "city": "Hal Safi",
-   "from": "22 December 2026 07:00",
-   "streets": [
-    "TRIQ BIEB IL-GARRA",
-    "TRIQ L- IBRAG",
-    "TRIQ STIEFNU ERARDI",
-    "TRIQ HLANTUN",
-    "TRIQ TAL- AJZAR",
-    "TRIQ SAN GORG",
-    "TRIQ TAL- PALMA",
-    "TREJQET TARSU",
-    "TRIQ TA' RQAJJA",
-    "TRIQ SAN GWANN"
-   ],
-   "to": "22 December 2026 13:00"
-  },
-  "7248cf21a5740011": {
-   "city": "San Giljan",
-   "from": "22 December 2026 06:00",
-   "streets": [
-    "TRIQ TA' MARMORA",
-    "TRIQ CLAIRE E. ENGEL",
-    "TRIQ JOHN BUONTEMPO"
-   ],
-   "to": "22 December 2026 14:00"
-  },
-  "72786013e11d8491": {
-   "city": "Iz-Zejtun",
-   "from": "22 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- LABOUR",
-    "TRIQ IL- MADONNA TAL-HNIENA"
-   ],
-   "to": "22 December 2026 13:00"
-  },
-  "79ee82399b4b873e": {
-   "city": "Il-Belt Valletta",
-   "from": "22 December 2026 04:30",
-   "streets": [
-    "TRIQ SAN GWANN",
-    "TRIQ TAT- TEATRU L-ANTIK",
-    "TRIQ SANTA LUCIJA",
-    "TRIQ SAN PAWL",
-    "TRIQ FELIC",
-    "TRIQ SANT' ORSLA"
-   ],
-   "to": "22 December 2026 08:30"
-  },
-  "7ada28cdc98bee3f": {
-   "city": "Santa Venera",
-   "from": "22 December 2026 07:30",
-   "streets": [
-    "TRIQ IL- BRUNZAR",
-    "TRIQ IN- NAGHAL",
-    "TRIQ IL- PARATA",
-    "TRIQ EMM. ATTARD"
-   ],
-   "to": "22 December 2026 13:30"
-  },
-  "7e3654250833f190": {
-   "city": "Santa Lucija",
-   "from": "22 December 2026 07:30",
-   "streets": [
-    "TRIQ IL- GJACINTI"
-   ],
-   "to": "22 December 2026 11:30"
-  },
-  "7fd01eabb3dd52aa": {
-   "city": "Ta’ Sannat",
-   "from": "22 December 2026 08:30",
-   "streets": [
-    "TRIQ TA' CENC",
-    "TRIQ SANTA MARIJA",
-    "TRIQ DUN XAND AQUILINA",
-    "PJAZZA SANTA MARGERITA",
-    "TRIQ TAL- MOXA"
-   ],
-   "to": "22 December 2026 11:30"
   },
   "9ae3c6360ac45fb8": {
    "city": "Il-Qrendi",
@@ -1376,29 +1279,6 @@
     "TRIQ SAN EDWARDU"
    ],
    "to": "23 December 2026 06:30"
-  },
-  "bdbd6e012a8057b1": {
-   "city": "Il-Marsa",
-   "from": "22 December 2026 07:00",
-   "streets": [
-    "TRIQ IT- TIGRIJA",
-    "TRIQ SIMPSON",
-    "TRIQ IS- SEBH",
-    "TRIQ ASCOT",
-    "TRIQ L- IRHAM",
-    "TRIQ DERBY",
-    "TRIQ DICEMBRU TLETTAX",
-    "SQAQ ROSS"
-   ],
-   "to": "22 December 2026 12:00"
-  },
-  "c8622875aab40ef6": {
-   "city": "Is-Siggiewi",
-   "from": "22 December 2026 07:00",
-   "streets": [
-    "TRIQ TA' GHAR LAPSI"
-   ],
-   "to": "22 December 2026 14:00"
   },
   "dcc2af12a0c2bcca": {
    "city": "Ghajnsielem",
