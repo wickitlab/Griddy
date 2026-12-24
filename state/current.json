@@ -792,20 +792,6 @@
    ],
    "to": "28 December 2026 13:30"
   },
-  "9ae3c6360ac45fb8": {
-   "city": "Il-Qrendi",
-   "from": "23 December 2026 15:00",
-   "streets": [
-    "TRIQ SAN NIKOLA",
-    "TRIQ IL- HMISTAX TA' AWISSU",
-    "TRIQ L- ISKOLA",
-    "TRIQ DUN NERIK MAHONEY",
-    "TRIQ IT- TABIB GREGORIO MIFSUD",
-    "TRIQ MONS. GUZEPPI DE PIRO",
-    "TRIQ IT- TORRI"
-   ],
-   "to": "23 December 2026 19:00"
-  },
   "9b4d4cc055b5ff8b": {
    "city": "Il-Marsa",
    "from": "30 December 2026 07:00",
@@ -817,39 +803,6 @@
     "TRIQ SAN FRANGISK"
    ],
    "to": "30 December 2026 12:00"
-  },
-  "b0d1d9ca875b59ee": {
-   "city": "L-Imgarr",
-   "from": "23 December 2026 08:00",
-   "streets": [
-    "TRIQ TA' HAGRAT",
-    "TRIQ RAMIRO CALI",
-    "TRIQ SANTA MARIJA"
-   ],
-   "to": "23 December 2026 14:00"
-  },
-  "b368428532ab3404": {
-   "city": "Birzebbuga",
-   "from": "23 December 2026 04:30",
-   "streets": [
-    "TRIQ BIRZEBBUGA",
-    "IL- BAJJA S-SABIHA",
-    "TRIQ ID- DULURI",
-    "TRIQ IL- PROGRESS",
-    "TRIQ SAN FILIPPU",
-    "MISRAH IS-' SUMMIT'",
-    "WESGHA CARMELO CARUANA",
-    "TRIQ SAN GWANN",
-    "TRIQ ALESSANDRU",
-    "TRIQ SAN FRANGISK SAVERJU",
-    "TRIQ IL- KARTAGINIZI",
-    "TRIQ IL- PROFS. ANTON TABONE",
-    "TRIQ SAN PATRIZJU",
-    "TRIQ BONNICI",
-    "TRIQ IL- PORT HIELES",
-    "TRIQ SAN EDWARDU"
-   ],
-   "to": "23 December 2026 06:30"
   },
   "c8b897d42fee8a26": {
    "city": "Is-Siggiewi",
@@ -890,29 +843,6 @@
     "PJAZZETTA 10 TA' DICEMBRU"
    ],
    "to": "29 December 2026 16:00"
-  },
-  "e3f3b53e514b2bfd": {
-   "city": "Il-Fgura",
-   "from": "23 December 2026 07:00",
-   "streets": [
-    "TRIQ L- GHARNUQ",
-    "TRIQ IR- RGHAJJA",
-    "TRIQ IL- FALKUNIER",
-    "TRIQ IL- KULUVERT",
-    "TRIQ MARY CARTER"
-   ],
-   "to": "23 December 2026 11:00"
-  },
-  "fbb6445990b9725f": {
-   "city": "Haz-Zebbug",
-   "from": "23 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- KURKANTA",
-    "TRIQ IL- MITHNA",
-    "SQAQ NRU. 1",
-    "TRIQ IL- KBIRA"
-   ],
-   "to": "23 December 2026 12:00"
   }
  }
 }
