@@ -652,20 +652,6 @@
    ],
    "to": "29 December 2026 11:00"
   },
-  "472e6a0590a577f6": {
-   "city": "Hal Ghaxaq",
-   "from": "28 December 2026 09:30",
-   "streets": [
-    "TRIQ TA' LORETU",
-    "TRIQ IC- COMBINI",
-    "DAWRET HAL GHAXAQ",
-    "TRIQ SAN FILIPPU",
-    "TRIQ SAN FILIPPU",
-    "SQAQ NRU. 1",
-    "TRIQ IT- TILLIERA"
-   ],
-   "to": "28 December 2026 13:30"
-  },
   "4ecb75f4010e7b69": {
    "city": "Bormla",
    "from": "29 December 2026 07:00",
@@ -773,20 +759,6 @@
    ],
    "to": "29 December 2026 11:00"
   },
-  "a01edf356da2030f": {
-   "city": "San Pawl il-Bahar",
-   "from": "28 December 2026 03:00",
-   "streets": [
-    "TRIQ RADDET IR-ROTI",
-    "TRIQ L- OQBRA PUNICI",
-    "TRIQ IS- SIMAR",
-    "TRIQ IL- PWALES",
-    "TRIQ L- AWWISTA",
-    "TRIQ IL- HAGRA L-WIEQFA",
-    "TRIQ IR- RIDOTT"
-   ],
-   "to": "28 December 2026 08:00"
-  },
   "a76f6b4d15bc592e": {
    "city": "San Pawl il-Bahar",
    "from": "29 December 2026 08:00",
@@ -807,38 +779,6 @@
     "TRIQ IL- QAQOCC"
    ],
    "to": "30 December 2026 12:00"
-  },
-  "c8b897d42fee8a26": {
-   "city": "Is-Siggiewi",
-   "from": "28 December 2026 07:00",
-   "streets": [
-    "TRIQ LORENZO GAFA'",
-    "TRIQ TAL- GHOLJA",
-    "TRIQ IS- SWIEQI",
-    "TRIQ PATRI GUZEPP DELIA",
-    "TRIQ IL- FAWWARA",
-    "PJAZZA CITTA' FERDINAND"
-   ],
-   "to": "28 December 2026 15:00"
-  },
-  "d70907157d488116": {
-   "city": "San Pawl il-Bahar",
-   "from": "28 December 2026 07:00",
-   "streets": [
-    "TRIQ IL- LAMPUKI",
-    "TRIQ IC- CAGHAQ"
-   ],
-   "to": "28 December 2026 14:00"
-  },
-  "d7ef862049246098": {
-   "city": "L-Imgarr",
-   "from": "28 December 2026 07:30",
-   "streets": [
-    "TRIQ TA' HAGRAT",
-    "TRIQ RAMIRO CALI",
-    "TRIQ SANTA MARIJA"
-   ],
-   "to": "28 December 2026 14:00"
   },
   "dcc2af12a0c2bcca": {
    "city": "Ghajnsielem",
