@@ -111,7 +111,7 @@
      ]
     }
    ],
-   "transformers_sha256": "386015a2c2b57ff36b67831fa32b322891941169dc8ccb0c5919509615d35b27"
+   "transformers_sha256": "d4f3f3053b1c2496c249878f0c2c54accb750894bd070330014121f132242161"
   },
   "42357": {
    "CaseID": "42357",
@@ -125,7 +125,7 @@
      ]
     }
    ],
-   "transformers_sha256": "d9f56e632fa6a0c0097536a1cfc583ae46f4b6b1c1f2cef4fa15938e8c471219"
+   "transformers_sha256": "94f645b41f70c74c3c7cb445eaf36178d76069c89abd9cbc7d0025a73c2a8ecc"
   },
   "42358": {
    "CaseID": "42358",
@@ -139,7 +139,7 @@
      ]
     }
    ],
-   "transformers_sha256": "c9c8a49719fa4640023790f83bf0aaaa0e592d42b95b6b65511cd0a6dca972cd"
+   "transformers_sha256": "e60ff197f80fa5fec5de4c52e0fe37cf433eeb21ede549280809b115706bda41"
   },
   "42360": {
    "CaseID": "42360",
@@ -153,7 +153,7 @@
      ]
     }
    ],
-   "transformers_sha256": "c6fcf9e151ec9ecab9d51ba971bcf42916d5ebe0421ed660e7c6cf6c8ac702c9"
+   "transformers_sha256": "ad079eebe1a373da9ffc612a43c2e8b6d32b840b799c52edf890946092083798"
   },
   "42361": {
    "CaseID": "42361",
@@ -175,7 +175,7 @@
      ]
     }
    ],
-   "transformers_sha256": "0054f1cc7830fd50ad4424ab0ca6fd1c8df81a37bf3b7d78a754a3aeb6257381"
+   "transformers_sha256": "f65cf7c288eb75613f1e78b2e1718ee720882ed0d390034b324ac429448311a9"
   },
   "42362": {
    "CaseID": "42362",
@@ -189,7 +189,7 @@
      ]
     }
    ],
-   "transformers_sha256": "bc3baecc76325356965f0d119f791d986a6932c30447ed02dc29e1e57b90d86c"
+   "transformers_sha256": "95c2bb8d2863caf131fed7473617b495ab50735f3d1d0740ffbf1169fa56da26"
   },
   "42366": {
    "CaseID": "42366",
@@ -203,7 +203,7 @@
      ]
     }
    ],
-   "transformers_sha256": "a3b5e161b75fb398abb434d54c914cece7ca2f000df12e36658a1f1ae9425de7"
+   "transformers_sha256": "35cedb6abb153d69ea2c65ed221e92b6528b9e9e6f80c878ad5274c902790806"
   },
   "42367": {
    "CaseID": "42367",
@@ -337,7 +337,7 @@
      ]
     }
    ],
-   "transformers_sha256": "be1683bcb687bb2a02262305f8165aae363965c8b9dcbbec6f76386c22c17ee4"
+   "transformers_sha256": "69c78dbe11e9aaf38ae465ffac485cd0dddbffabcf042c3e8635e858eed1b255"
   },
   "42368": {
    "CaseID": "42368",
@@ -351,7 +351,7 @@
      ]
     }
    ],
-   "transformers_sha256": "203a0b23e034cf0870a24b4e5b6f6c84ff2c0b029fe01f27e54383ee291b4012"
+   "transformers_sha256": "5a1c726c13e576118744f663e8211047f4614e9b40472ea01de8cdb2ed58d8cd"
   },
   "42369": {
    "CaseID": "42369",
@@ -365,7 +365,7 @@
      ]
     }
    ],
-   "transformers_sha256": "648feebb72faad9c1f423778265baf86d0780209a4f6dd40d5b1d2760dcad1e1"
+   "transformers_sha256": "123fac0f6b3340aab29c5b907c422e4da2a550875678f4479aa05844bdaba29b"
   },
   "42370": {
    "CaseID": "42370",
@@ -499,7 +499,7 @@
      ]
     }
    ],
-   "transformers_sha256": "97715ce4933f474d697e5c1ecfb082965b143617cacdcf332a547798da861790"
+   "transformers_sha256": "0bd35c2f15b7e70d60215cbfe5d17640cbe706774719b9faff97be396963dbe8"
   },
   "42371": {
    "CaseID": "42371",
@@ -513,7 +513,7 @@
      ]
     }
    ],
-   "transformers_sha256": "d9d9853ff816dfaf32b7c6b2250dce3fa330c75080e834cacb1b234a90e3559c"
+   "transformers_sha256": "983b6292c570e8bcd0b67c6a3b1aa913111a926b3e19056bd948a2541ea12a3b"
   },
   "42372": {
    "CaseID": "42372",
@@ -527,7 +527,7 @@
      ]
     }
    ],
-   "transformers_sha256": "1805decac5559bae4d741bbcc5d2bb84847517cd0365622914a9d7d04df3d120"
+   "transformers_sha256": "d454a1a70cf513cc9933cb8421e61552b6a4bd014a1f19dd63807352199b9a40"
   },
   "42373": {
    "CaseID": "42373",
@@ -541,7 +541,7 @@
      ]
     }
    ],
-   "transformers_sha256": "ed4cc910a8049f2f914bfe58f94be95daeb211ff4ece068349bbe0d210a4122e"
+   "transformers_sha256": "3170bcea461e33843d8ac411794072f55b0a5a110fa9d8f9ca537f587f7ffc2e"
   },
   "42374": {
    "CaseID": "42374",
@@ -555,7 +555,7 @@
      ]
     }
    ],
-   "transformers_sha256": "ec4c3dbdf5b8d9788ce5d0affa50521d6045eee6869e7c71d5a6e0a02527b738"
+   "transformers_sha256": "b5cebaa5779bd0ab893d3f7a67aad628e35d5c068c5437d2efcd31e718625656"
   },
   "42375": {
    "CaseID": "42375",
@@ -577,7 +577,7 @@
      ]
     }
    ],
-   "transformers_sha256": "74356c08482cd60689e0a4db1e90a3e35e6096fa3dba31e4dcbbb366960849b9"
+   "transformers_sha256": "c9bb508b018a85a87173df1f69b4fbc5c4f4a5178e1cfeb06a5208cd490558d5"
   },
   "42376": {
    "CaseID": "42376",
@@ -819,7 +819,7 @@
      ]
     }
    ],
-   "transformers_sha256": "7ec1c339fd2244eb5fd453702bfb666c73ae377d16deada05cfbaef5c4f503b6"
+   "transformers_sha256": "873d3163d23f8a2448b833d401c9a979e8c42d257726dd34a4617177335649e0"
   },
   "42377": {
    "CaseID": "42377",
@@ -911,7 +911,7 @@
      ]
     }
    ],
-   "transformers_sha256": "e5345961a8b0a95b4c178f3f7d10d251bf345ff31b84c54c36735d2ba686e8b8"
+   "transformers_sha256": "564d9d5fcb3ebe4dea5183c38358c6667bc7ad197593638d6c27f64b4f772084"
   },
   "42378": {
    "CaseID": "42378",
@@ -1023,7 +1023,7 @@
      ]
     }
    ],
-   "transformers_sha256": "43c7291c5b1ae134f96c1dc5fee8c9b3a6a14d8344f71478a1973b7e65559c90"
+   "transformers_sha256": "d67b5fee27904909069d8c9a70d2709c34cd33272815f0784d8d3166970e9066"
   },
   "42379": {
    "CaseID": "42379",
@@ -1135,7 +1135,7 @@
      ]
     }
    ],
-   "transformers_sha256": "182d05806586478b2f7e0fddceaccf90db4ce4e83811f6258065cc6cb7088a7f"
+   "transformers_sha256": "2a07518845c7bba4b3a3a254a4849cab8e4f1abcd52a828a92fd87bb3561f621"
   },
   "42380": {
    "CaseID": "42380",
@@ -1319,7 +1319,7 @@
      ]
     }
    ],
-   "transformers_sha256": "8698f2474b8f128d4cced9f1d218b5ce887757fcd1df9c054592105a43d6b6ee"
+   "transformers_sha256": "817e03ba1955fc7df35f3f3ce11dc7ed9f50b16c18f579c37c97def5eb92eeb3"
   },
   "42381": {
    "CaseID": "42381",
@@ -1333,7 +1333,7 @@
      ]
     }
    ],
-   "transformers_sha256": "5268d16da3a35a305be0c7cb6552e29381d458cbba5f31c65c2b14afb62321f2"
+   "transformers_sha256": "2e14f1049631f8e619d2ad2cea60c25e794ef0e08791c43b3356126ae4f08533"
   },
   "42382": {
    "CaseID": "42382",
@@ -1377,7 +1377,7 @@
      ]
     }
    ],
-   "transformers_sha256": "c69358e57a34ef51b8ef19f01f4a3061c0676023f43772b56569dbf15dd5879e"
+   "transformers_sha256": "4138daa891c2ce5a586fd1e9395d30a07a76c0ac902dfb577f3d4c090f2da350"
   },
   "42383": {
    "CaseID": "42383",
@@ -1405,7 +1405,39 @@
      ]
     }
    ],
-   "transformers_sha256": "1ba239d7b9f3ff3c5e384a1bb58a40c3235c5b3b63f9559c82d2398ed7cbee1f"
+   "transformers_sha256": "1a50f45791f23f6f65334b2989ac93bb9c685379f4fc348bdb6388a2793495a6"
+  },
+  "42385": {
+   "CaseID": "42385",
+   "EndDate": "2027-01-06T11:00:00+01:00",
+   "StartDate": "2027-01-06T09:00:00+01:00",
+   "transformers": [
+    {
+     "TransformerId": "1461",
+     "feeders": [
+      "4",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "1461",
+     "feeders": [
+      "4",
+      "2",
+      "3"
+     ]
+    },
+    {
+     "TransformerId": "1461",
+     "feeders": [
+      "4",
+      "2",
+      "3"
+     ]
+    }
+   ],
+   "transformers_sha256": "6b163cad005c5f6992827a636cc1ef7da07e424c71525f283024fdb01b96729f"
   }
  },
  "planned_page": {
@@ -1458,6 +1490,56 @@
    ],
    "to": "30 December 2026 07:00"
   },
+  "2e1bd1830b20e1b9": {
+   "city": "Il-Mellieha",
+   "from": "04 January 2027 09:00",
+   "streets": [
+    "MISTRA FISHFARM AREA"
+   ],
+   "to": "04 January 2027 13:00"
+  },
+  "3fc5af89d1528694": {
+   "city": "L-Imqabba",
+   "from": "05 January 2027 04:30",
+   "streets": [
+    "TRIQ IL- MURSELLI",
+    "TRIQ HAL KIRKOP",
+    "TRIQ IN- NAZZARENU",
+    "TRIQ IL- HAJT TAL-MATLA",
+    "TRIQ IL- FAMILJA BRANCATI",
+    "TRIQ IL- KATAKOMBI",
+    "TRIQ DUN NIKOL ZAMMIT",
+    "TRIQ DUN GERALDU MANGION",
+    "TRIQ MONS. ALFONS CARUANA",
+    "TRIQ MIKIEL ZAMMIT",
+    "TRIQ DUN ANGLU MALLIA",
+    "TRIQ FILIPPO VENUTI",
+    "TRIQ GEORGE MARTIN",
+    "TRIQ GANNI DARMANIN",
+    "TRIQ TAL- MENTNA",
+    "PJAZZA TAL- GUBLEW TAD-DJAMANTI",
+    "TRIQ MIKELINA GALEA",
+    "TRIQ TAL- FRIEFET"
+   ],
+   "to": "05 January 2027 07:00"
+  },
+  "47f2eb096a587882": {
+   "city": "Tal-Pietà",
+   "from": "05 January 2027 07:30",
+   "streets": [
+    "TRIQ QRAJTEN"
+   ],
+   "to": "05 January 2027 13:30"
+  },
+  "5bf514c66ff4cbd3": {
+   "city": "Santa Venera",
+   "from": "06 January 2027 07:30",
+   "streets": [
+    "TRIQ REGJONALI",
+    "TRIQ IL- FANALI"
+   ],
+   "to": "06 January 2027 13:30"
+  },
   "6acdb7f646aa949b": {
    "city": "Hal Balzan",
    "from": "14 January 2027 19:00",
@@ -1473,6 +1555,14 @@
     "VJAL DE PAULE"
    ],
    "to": "14 January 2027 12:00"
+  },
+  "781eb6c09280badf": {
+   "city": "Marsaxlokk",
+   "from": "07 January 2027 07:30",
+   "streets": [
+    "TRIQ MARSAXLOKK"
+   ],
+   "to": "07 January 2027 12:00"
   },
   "7a4a39ab47e86dad": {
    "city": "Is-Siggiewi",
@@ -1560,6 +1650,81 @@
     "TRIQ DUN GERALDU MANGION"
    ],
    "to": "04 January 2027 13:00"
+  },
+  "ef364489147ca9c2": {
+   "city": "Iz-Zebbug",
+   "from": "06 January 2027 09:00",
+   "streets": [
+    "TRIQ SAN MIKIEL",
+    "TRIQ IL- MADONNA TAC-CICRI",
+    "TRIQ SKAPUCCINA",
+    "TRIQ TA' ZAQI",
+    "TRIQ IL- KACCATURI",
+    "TRIQ GHAJN MHELHEL",
+    "TRIQ TAL- KONTI",
+    "TRIQ DUN FRANGISK STIVALA",
+    "TRIQ SAGHTRIJA",
+    "TRIQ L-GHAZZIELA",
+    "TRIQ TAL- HLUQ",
+    "TRIQ L- ONICI"
+   ],
+   "to": "06 January 2027 11:30"
+  },
+  "f6e273da9eb33926": {
+   "city": "L-Imqabba",
+   "from": "04 January 2027 22:00",
+   "streets": [
+    "TRIQ IS- SALJATURA",
+    "TRIQ IL- FAMILJA BRANCATI",
+    "TRIQ L- ISPNAR",
+    "PJAZZA TAL- GUBLEW TAD-DJAMANTI",
+    "TRIQ TAT- TORBA"
+   ],
+   "to": "05 January 2027 03:00"
+  },
+  "f7dd76cdbe70a8df": {
+   "city": "Iz-Zejtun",
+   "from": "07 January 2027 07:30",
+   "streets": [
+    "TRIQ IL- PRESIDENT ANTON BUTTIGIEG",
+    "TRIQ EMANUEL CANNATACI",
+    "TRIQ HAL BISBUT",
+    "TRIQ TA' TNELLA",
+    "TRIQ HAL BAJDA",
+    "TRIQ SAN DUMINKU",
+    "TRIQ SAN ALFONSU",
+    "TRIQ SAN PIETRU",
+    "SQAQ SAN ANARD",
+    "TRIQ IL- PRESIDENT ANTON BUTTIGIEG",
+    "SQAQ NRU. 2",
+    "TRIQ MARSAXLOKK",
+    "TRIQ ID- DWIEMES",
+    "TRIQ MARSAXLOKK",
+    "SQAQ FI",
+    "TRIQ IL- KOTOB",
+    "TRIQ SANTU KRISTU",
+    "TRIQ IL- HALL",
+    "TRIQ TA' TNELLA",
+    "SQAQ FI",
+    "TRIQ CARMELO CARABOTT"
+   ],
+   "to": "07 January 2027 12:00"
+  },
+  "fe0a667f212354bd": {
+   "city": "L-Imgarr",
+   "from": "04 January 2027 07:00",
+   "streets": [
+    "AREA TA'MERENJU",
+    "TRIQ IL- BANJIJIET RUMANI",
+    "TRIQ SIR HARRY LUKE",
+    "TRIQ GHAJN TUFFIEHA",
+    "SQAQ TA' CIANTAR",
+    "SQAQ IN- NAHAL",
+    "TRIQ RIH IL-BARRIERA",
+    "TREJQET IL- BARRIERA",
+    "TRIQ IL- PALMA"
+   ],
+   "to": "04 January 2027 15:00"
   },
   "febb3464d6c1b767": {
    "city": "Il-Qrendi",
