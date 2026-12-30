@@ -1,5 +1,16 @@
 {
- "live": {},
+ "live": {
+  "933c244bc2dfd927": {
+   "CreatedDate": "2026-12-30T02:11:14.217+01:00",
+   "Id": 189632,
+   "Localities": "Gzira, San Gwann, Sliema, St. Julian's",
+   "OutageId": 19703,
+   "OutageType": 2,
+   "estimatedtime": "3hrs",
+   "geometry_sha256": "1c3a8f0394df05a4ff9f23c5c18fc62b00892b7c517049ba45886add5efe8b50",
+   "lastupdated": "2026-12-30T00:49:11.16+01:00"
+  }
+ },
  "planned": {
   "42261": {
    "CaseID": "42261",
@@ -1239,6 +1250,32 @@
   }
  },
  "planned_page": {
+  "05e5a587941f0f02": {
+   "city": "H’Attard",
+   "from": "14 January 2027 19:00",
+   "streets": [
+    "TRIQ SANT' ANTON",
+    "TRIQ IL- LINJA",
+    "TRIQ BIRKIRKARA",
+    "TRIQ IL- KONTI R. BARBARO",
+    "TRIQ OSCAR TESTA",
+    "TRIQ LORD STRICKLAND",
+    "TREJQET TA' REGIN"
+   ],
+   "to": "14 January 2027 21:00"
+  },
+  "06fc7e46ed038291": {
+   "city": "Santa Venera",
+   "from": "06 January 2027 07:30",
+   "streets": [
+    "TRIQ BRIGHELLA",
+    "TRIQ GUZE' PACE",
+    "TRIQ ABELA",
+    "TRIQ IL- LUNZJATA",
+    "TRIQ L- ERBATAX TA' NOVEMBRU"
+   ],
+   "to": "06 January 2027 12:00"
+  },
   "0f57cf8cb6ebd42a": {
    "city": "Ir-Rabat, Ghawdex",
    "from": "29 December 2026 07:30",
@@ -1246,6 +1283,21 @@
     "TRIQ IS- SAGHTAR"
    ],
    "to": "29 December 2026 16:00"
+  },
+  "1803e1d961744dfb": {
+   "city": "Il-Hamrun",
+   "from": "06 January 2027 07:30",
+   "streets": [
+    "TRIQ CENSU BUGEJA",
+    "TRIQ ADELAIDE CINI",
+    "TRIQ IL- KANONKU BONNICI",
+    "TRIQ BARTH",
+    "TRIQ FRA GAETANO PACE FORNO",
+    "TRIQ GAFA'",
+    "TRIQ BRIGHELLA",
+    "TRIQ GUZE' PACE"
+   ],
+   "to": "06 January 2027 12:00"
   },
   "1969858b0711f47a": {
    "city": "Hal Luqa",
@@ -1259,6 +1311,14 @@
     "TRIQ IL- GDIDA"
    ],
    "to": "29 December 2026 11:00"
+  },
+  "1c17fd07a5a7da3f": {
+   "city": "San Pawl il-Bahar",
+   "from": "30 December 2026 04:00",
+   "streets": [
+    "TRIQ BURMARRAD"
+   ],
+   "to": "30 December 2026 07:00"
   },
   "4ecb75f4010e7b69": {
    "city": "Bormla",
@@ -1297,6 +1357,22 @@
     "TRIQ IL- PALMA"
    ],
    "to": "29 December 2026 17:00"
+  },
+  "6acdb7f646aa949b": {
+   "city": "Hal Balzan",
+   "from": "14 January 2027 19:00",
+   "streets": [
+    "VJAL DE PAULE"
+   ],
+   "to": "14 January 2027 21:00"
+  },
+  "6f5cfa0790f73c1f": {
+   "city": "Hal Balzan",
+   "from": "14 January 2027 08:00",
+   "streets": [
+    "VJAL DE PAULE"
+   ],
+   "to": "14 January 2027 12:00"
   },
   "7a4a39ab47e86dad": {
    "city": "Is-Siggiewi",
@@ -1367,6 +1443,32 @@
    ],
    "to": "29 December 2026 11:00"
   },
+  "a35572584014f1a1": {
+   "city": "Il-Mosta",
+   "from": "04 January 2027 07:30",
+   "streets": [
+    "TRIQ ID- DAWR",
+    "TRIQ IT- TAHHAN",
+    "VJAL L- INDIPENDENZA",
+    "TRIQ L- ALWETTA",
+    "TRIQ IL- BUFULA HAMRA",
+    "TRIQ IL- FAMILJA CUMBO",
+    "TRIQ IL- GZARI",
+    "TRIQ L- ISTRINGELL",
+    "TRIQ IL- KULTELLAZZ",
+    "TRIQ IL- MITHNA",
+    "TAD- DIB SKEMA TAL- ' HOME OWNERSHIP '",
+    "TRIQ L- ISTIRATUR",
+    "TRIQ IL- BALLATA",
+    "TRIQ IL- BDOTI",
+    "TRIQ IN- NASBA",
+    "TRIQ IL- PLANEC",
+    "TRIQ IL- GRADILJOLI",
+    "TRIQ IR- RUZINJOL",
+    "TRIQ ALOFJU WIGNACOURT"
+   ],
+   "to": "04 January 2027 12:00"
+  },
   "a76f6b4d15bc592e": {
    "city": "San Pawl il-Bahar",
    "from": "29 December 2026 08:00",
@@ -1376,6 +1478,20 @@
     "TREJQET PATRI GWANN F. GRIMA"
    ],
    "to": "29 December 2026 12:00"
+  },
+  "b6b3e7db1f29740e": {
+   "city": "H’Attard",
+   "from": "14 January 2027 08:00",
+   "streets": [
+    "TRIQ SANT' ANTON",
+    "TRIQ IL- LINJA",
+    "TRIQ BIRKIRKARA",
+    "TRIQ IL- KONTI R. BARBARO",
+    "TRIQ OSCAR TESTA",
+    "TRIQ LORD STRICKLAND",
+    "TREJQET TA' REGIN"
+   ],
+   "to": "14 January 2027 12:00"
   },
   "ba1fc58dc5c84450": {
    "city": "Haz-Zabbar",
@@ -1415,6 +1531,17 @@
    ],
    "to": "29 December 2026 16:00"
   },
+  "e3bbcba4885a5b94": {
+   "city": "L-Imqabba",
+   "from": "04 January 2027 07:00",
+   "streets": [
+    "TRIQ HAL KIRKOP",
+    "TRIQ IN- NAZZARENU",
+    "TRIQ DUN NIKOL ZAMMIT",
+    "TRIQ DUN GERALDU MANGION"
+   ],
+   "to": "04 January 2027 13:00"
+  },
   "ecb47b0d9dd36d3b": {
    "city": "Il-Qrendi",
    "from": "29 December 2026 15:00",
@@ -1428,6 +1555,20 @@
     "TRIQ IT- TORRI"
    ],
    "to": "29 December 2026 18:30"
+  },
+  "febb3464d6c1b767": {
+   "city": "Il-Qrendi",
+   "from": "05 January 2027 15:30",
+   "streets": [
+    "TRIQ SAN NIKOLA",
+    "TRIQ IL- HMISTAX TA' AWISSU",
+    "TRIQ L- ISKOLA",
+    "TRIQ DUN NERIK MAHONEY",
+    "TRIQ IT- TABIB GREGORIO MIFSUD",
+    "TRIQ MONS. GUZEPPI DE PIRO",
+    "TRIQ IT- TORRI"
+   ],
+   "to": "05 January 2027 18:00"
   }
  }
 }
