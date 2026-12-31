@@ -1482,14 +1482,6 @@
    ],
    "to": "06 January 2027 12:00"
   },
-  "1c17fd07a5a7da3f": {
-   "city": "San Pawl il-Bahar",
-   "from": "30 December 2026 04:00",
-   "streets": [
-    "TRIQ BURMARRAD"
-   ],
-   "to": "30 December 2026 07:00"
-  },
   "2e1bd1830b20e1b9": {
    "city": "Il-Mellieha",
    "from": "04 January 2027 09:00",
@@ -1564,31 +1556,6 @@
    ],
    "to": "07 January 2027 12:00"
   },
-  "7a4a39ab47e86dad": {
-   "city": "Is-Siggiewi",
-   "from": "30 December 2026 07:00",
-   "streets": [
-    "TRIQ LORENZO GAFA'",
-    "TRIQ TAL- GHOLJA",
-    "TRIQ IS- SWIEQI",
-    "TRIQ PATRI GUZEPP DELIA",
-    "TRIQ IL- FAWWARA",
-    "PJAZZA CITTA' FERDINAND"
-   ],
-   "to": "30 December 2026 12:00"
-  },
-  "9b4d4cc055b5ff8b": {
-   "city": "Il-Marsa",
-   "from": "30 December 2026 07:00",
-   "streets": [
-    "TRIQ ISOUARD",
-    "TRIQ AZZOPARDI",
-    "TRIQ SAN MIKIEL",
-    "TRIQ L- ASSUNTA",
-    "TRIQ SAN FRANGISK"
-   ],
-   "to": "30 December 2026 12:00"
-  },
   "a35572584014f1a1": {
    "city": "Il-Mosta",
    "from": "04 January 2027 07:30",
@@ -1628,17 +1595,6 @@
     "TREJQET TA' REGIN"
    ],
    "to": "14 January 2027 12:00"
-  },
-  "ba1fc58dc5c84450": {
-   "city": "Haz-Zabbar",
-   "from": "30 December 2026 07:30",
-   "streets": [
-    "TRIQ IL- MAGHSAR",
-    "SQAQ BURSETT",
-    "MISRAH SAN NIKOLA",
-    "TRIQ IL- QAQOCC"
-   ],
-   "to": "30 December 2026 12:00"
   },
   "e3bbcba4885a5b94": {
    "city": "L-Imqabba",
